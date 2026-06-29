@@ -1,0 +1,17 @@
+Reservoir,Area (km²),Product,σ|error| (m),RMSE (m),Npairs,Meets 10 cm req.,Meets area-based req.
+Deserto,0.06,PIXC Filtered,0.121,0.14,40,False,True
+Deserto,0.06,LakeSP,0.137,0.13,16,False,True
+Convento,0.11,PIXC Filtered,0.108,0.14,91,False,True
+Convento,0.11,LakeSP,0.079,1.7,38,True,True
+Violete,0.12,PIXC Filtered,0.104,0.13,92,False,True
+Violete,0.12,LakeSP,0.166,0.18,81,False,True
+Governo,0.31,PIXC Filtered,0.059,0.08,85,True,True
+Governo,0.31,LakeSP,0.138,0.19,80,False,True
+Marcelo Prefeito,0.4,PIXC Filtered,0.102,0.14,56,False,True
+Marcelo Prefeito,0.4,LakeSP,0.101,0.19,47,False,True
+Carrapateira,0.46,PIXC Filtered,0.089,0.08,92,True,True
+Carrapateira,0.46,LakeSP,0.087,0.1,81,True,True
+Várzea do Morro,1.04,PIXC Filtered,0.044,0.05,92,True,True
+Várzea do Morro,1.04,LakeSP,0.044,0.07,80,True,True
+Palmares,1.993,PIXC Filtered,0.075,0.08,91,True,True
+Palmares,1.993,LakeSP,0.114,0.13,80,False,False

@@ -1,0 +1,865 @@
+Reservoir,Version,Product,RMSEts,N_RMSE,N_pixels,1sigma_prod,sigma68_prod,Bias,Points_TS,Filter
+Deserto,SWOT_verD_F1_G1_geometric_error,PIXC,0.57,92,13621.0,0.437,0.617,0.372,92,F1_G1_geometric_error
+Deserto,SWOT_verD_F1_G1_geometric_error,PIXC Filtered,0.08,21,2465.0,0.047,0.084,-0.06,21,F1_G1_geometric_error
+Deserto,SWOT_verD_F1_G1_geometric_error,PIXCVEC,0.11,21,2681.0,0.096,0.084,-0.05,21,F1_G1_geometric_error
+Deserto,SWOT_verD_F1_G1_geometric_error,PIXC Merg/Mask,0.08,18,2395.0,0.047,0.074,-0.061,18,F1_G1_geometric_error
+Deserto,SWOT_verD_F1_G1_geometric_error,PIXC Merg/Mask Filtered,0.08,18,2394.0,0.047,0.074,-0.061,18,F1_G1_geometric_error
+Deserto,SWOT_verD_F1_G1_geometric_error,LakeSP,0.13,16,,0.113,0.137,-0.065,16,F1_G1_geometric_error
+Convento,SWOT_verD_F1_G1_geometric_error,PIXC,0.16,92,22447.0,0.115,0.137,0.107,92,F1_G1_geometric_error
+Convento,SWOT_verD_F1_G1_geometric_error,PIXC Filtered,0.1,65,7219.0,0.086,0.091,0.049,65,F1_G1_geometric_error
+Convento,SWOT_verD_F1_G1_geometric_error,PIXCVEC,0.09,41,7497.0,0.078,0.078,0.049,41,F1_G1_geometric_error
+Convento,SWOT_verD_F1_G1_geometric_error,PIXC Merg/Mask,0.08,42,6379.0,0.058,0.075,0.049,42,F1_G1_geometric_error
+Convento,SWOT_verD_F1_G1_geometric_error,PIXC Merg/Mask Filtered,0.08,41,5994.0,0.06,0.076,0.046,41,F1_G1_geometric_error
+Convento,SWOT_verD_F1_G1_geometric_error,LakeSP,1.7,38,,1.702,0.079,0.284,38,F1_G1_geometric_error
+Violete,SWOT_verD_F1_G1_geometric_error,PIXC,0.21,92,41797.0,0.1,0.243,0.182,92,F1_G1_geometric_error
+Violete,SWOT_verD_F1_G1_geometric_error,PIXC Filtered,0.16,92,31245.0,0.104,0.173,0.119,92,F1_G1_geometric_error
+Violete,SWOT_verD_F1_G1_geometric_error,PIXCVEC,0.16,92,52757.0,0.105,0.159,0.127,92,F1_G1_geometric_error
+Violete,SWOT_verD_F1_G1_geometric_error,PIXC Merg/Mask,0.15,92,33491.0,0.1,0.167,0.111,92,F1_G1_geometric_error
+Violete,SWOT_verD_F1_G1_geometric_error,PIXC Merg/Mask Filtered,0.16,92,31154.0,0.104,0.168,0.119,92,F1_G1_geometric_error
+Violete,SWOT_verD_F1_G1_geometric_error,LakeSP,0.18,81,,0.14,0.166,0.115,81,F1_G1_geometric_error
+Governo,SWOT_verD_F1_G1_geometric_error,PIXC,0.14,92,54217.0,0.112,0.1,0.092,92,F1_G1_geometric_error
+Governo,SWOT_verD_F1_G1_geometric_error,PIXC Filtered,0.12,90,29047.0,0.103,0.069,0.065,90,F1_G1_geometric_error
+Governo,SWOT_verD_F1_G1_geometric_error,PIXCVEC,0.21,90,49877.0,0.161,0.16,0.13,90,F1_G1_geometric_error
+Governo,SWOT_verD_F1_G1_geometric_error,PIXC Merg/Mask,0.17,88,29515.0,0.161,0.098,0.047,88,F1_G1_geometric_error
+Governo,SWOT_verD_F1_G1_geometric_error,PIXC Merg/Mask Filtered,0.17,88,28529.0,0.161,0.083,0.044,88,F1_G1_geometric_error
+Governo,SWOT_verD_F1_G1_geometric_error,LakeSP,0.19,80,,0.159,0.138,0.103,80,F1_G1_geometric_error
+Marcelo,SWOT_verD_F1_G1_geometric_error,PIXC,0.17,92,134111.0,0.147,0.141,0.079,92,F1_G1_geometric_error
+Marcelo,SWOT_verD_F1_G1_geometric_error,PIXC Filtered,0.16,66,49108.0,0.141,0.127,0.077,66,F1_G1_geometric_error
+Marcelo,SWOT_verD_F1_G1_geometric_error,PIXCVEC,0.13,55,47272.0,0.125,0.114,0.04,55,F1_G1_geometric_error
+Marcelo,SWOT_verD_F1_G1_geometric_error,PIXC Merg/Mask,0.11,56,47713.0,0.088,0.096,0.069,56,F1_G1_geometric_error
+Marcelo,SWOT_verD_F1_G1_geometric_error,PIXC Merg/Mask Filtered,0.11,56,47713.0,0.088,0.096,0.069,56,F1_G1_geometric_error
+Marcelo,SWOT_verD_F1_G1_geometric_error,LakeSP,0.19,47,,0.19,0.101,0.031,47,F1_G1_geometric_error
+Carrapateira,SWOT_verD_F1_G1_geometric_error,PIXC,0.09,92,43108.0,0.038,0.092,0.084,92,F1_G1_geometric_error
+Carrapateira,SWOT_verD_F1_G1_geometric_error,PIXC Filtered,0.09,92,23298.0,0.038,0.088,0.078,92,F1_G1_geometric_error
+Carrapateira,SWOT_verD_F1_G1_geometric_error,PIXCVEC,0.1,92,33574.0,0.06,0.09,0.076,92,F1_G1_geometric_error
+Carrapateira,SWOT_verD_F1_G1_geometric_error,PIXC Merg/Mask,0.09,92,27094.0,0.039,0.086,0.076,92,F1_G1_geometric_error
+Carrapateira,SWOT_verD_F1_G1_geometric_error,PIXC Merg/Mask Filtered,0.08,91,22550.0,0.037,0.088,0.077,91,F1_G1_geometric_error
+Carrapateira,SWOT_verD_F1_G1_geometric_error,LakeSP,0.1,81,,0.069,0.087,0.07,81,F1_G1_geometric_error
+Varzea,SWOT_verD_F1_G1_geometric_error,PIXC,0.05,92,186970.0,0.033,0.045,0.031,92,F1_G1_geometric_error
+Varzea,SWOT_verD_F1_G1_geometric_error,PIXC Filtered,0.04,92,109075.0,0.032,0.043,0.029,92,F1_G1_geometric_error
+Varzea,SWOT_verD_F1_G1_geometric_error,PIXCVEC,0.04,92,170510.0,0.034,0.045,0.027,92,F1_G1_geometric_error
+Varzea,SWOT_verD_F1_G1_geometric_error,PIXC Merg/Mask,0.04,92,153346.0,0.033,0.043,0.03,92,F1_G1_geometric_error
+Varzea,SWOT_verD_F1_G1_geometric_error,PIXC Merg/Mask Filtered,0.04,92,108034.0,0.033,0.042,0.031,92,F1_G1_geometric_error
+Varzea,SWOT_verD_F1_G1_geometric_error,LakeSP,0.07,80,,0.064,0.044,0.019,80,F1_G1_geometric_error
+Palmares,SWOT_verD_F1_G1_geometric_error,PIXC,0.17,91,787197.0,0.063,0.179,0.154,91,F1_G1_geometric_error
+Palmares,SWOT_verD_F1_G1_geometric_error,PIXC Filtered,0.11,91,300822.0,0.054,0.11,0.091,91,F1_G1_geometric_error
+Palmares,SWOT_verD_F1_G1_geometric_error,PIXCVEC,0.11,91,259107.0,0.059,0.117,0.098,91,F1_G1_geometric_error
+Palmares,SWOT_verD_F1_G1_geometric_error,PIXC Merg/Mask,0.11,91,296034.0,0.054,0.113,0.092,91,F1_G1_geometric_error
+Palmares,SWOT_verD_F1_G1_geometric_error,PIXC Merg/Mask Filtered,0.11,91,295912.0,0.054,0.113,0.092,91,F1_G1_geometric_error
+Palmares,SWOT_verD_F1_G1_geometric_error,LakeSP,0.13,80,,0.099,0.114,0.081,80,F1_G1_geometric_error
+Deserto,SWOT_verD_F2_G1_geometric_error_false_water,PIXC,0.57,92,13621.0,0.437,0.617,0.372,92,F2_G1_geometric_error_false_water
+Deserto,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Filtered,0.09,19,1432.0,0.063,0.084,-0.064,19,F2_G1_geometric_error_false_water
+Deserto,SWOT_verD_F2_G1_geometric_error_false_water,PIXCVEC,0.11,21,2681.0,0.096,0.084,-0.05,21,F2_G1_geometric_error_false_water
+Deserto,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Merg/Mask,0.08,18,2395.0,0.047,0.074,-0.061,18,F2_G1_geometric_error_false_water
+Deserto,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Merg/Mask Filtered,0.09,18,1396.0,0.054,0.09,-0.07,18,F2_G1_geometric_error_false_water
+Deserto,SWOT_verD_F2_G1_geometric_error_false_water,LakeSP,0.13,16,,0.113,0.137,-0.065,16,F2_G1_geometric_error_false_water
+Convento,SWOT_verD_F2_G1_geometric_error_false_water,PIXC,0.16,92,22447.0,0.115,0.137,0.107,92,F2_G1_geometric_error_false_water
+Convento,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Filtered,0.1,65,6569.0,0.091,0.093,0.048,65,F2_G1_geometric_error_false_water
+Convento,SWOT_verD_F2_G1_geometric_error_false_water,PIXCVEC,0.09,41,7497.0,0.078,0.078,0.049,41,F2_G1_geometric_error_false_water
+Convento,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Merg/Mask,0.08,42,6379.0,0.058,0.075,0.049,42,F2_G1_geometric_error_false_water
+Convento,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Merg/Mask Filtered,0.07,41,5556.0,0.062,0.072,0.038,41,F2_G1_geometric_error_false_water
+Convento,SWOT_verD_F2_G1_geometric_error_false_water,LakeSP,1.7,38,,1.702,0.079,0.284,38,F2_G1_geometric_error_false_water
+Violete,SWOT_verD_F2_G1_geometric_error_false_water,PIXC,0.21,92,41797.0,0.1,0.243,0.182,92,F2_G1_geometric_error_false_water
+Violete,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Filtered,0.14,92,14323.0,0.118,0.112,0.071,92,F2_G1_geometric_error_false_water
+Violete,SWOT_verD_F2_G1_geometric_error_false_water,PIXCVEC,0.16,92,52757.0,0.105,0.159,0.127,92,F2_G1_geometric_error_false_water
+Violete,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Merg/Mask,0.15,92,33491.0,0.1,0.167,0.111,92,F2_G1_geometric_error_false_water
+Violete,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Merg/Mask Filtered,0.12,92,14306.0,0.115,0.1,0.034,92,F2_G1_geometric_error_false_water
+Violete,SWOT_verD_F2_G1_geometric_error_false_water,LakeSP,0.18,81,,0.14,0.166,0.115,81,F2_G1_geometric_error_false_water
+Governo,SWOT_verD_F2_G1_geometric_error_false_water,PIXC,0.14,92,54217.0,0.112,0.1,0.092,92,F2_G1_geometric_error_false_water
+Governo,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Filtered,0.13,90,22203.0,0.122,0.067,0.059,90,F2_G1_geometric_error_false_water
+Governo,SWOT_verD_F2_G1_geometric_error_false_water,PIXCVEC,0.21,90,49877.0,0.161,0.16,0.13,90,F2_G1_geometric_error_false_water
+Governo,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Merg/Mask,0.17,88,29515.0,0.161,0.098,0.047,88,F2_G1_geometric_error_false_water
+Governo,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Merg/Mask Filtered,0.17,89,21936.0,0.167,0.082,0.017,89,F2_G1_geometric_error_false_water
+Governo,SWOT_verD_F2_G1_geometric_error_false_water,LakeSP,0.19,80,,0.159,0.138,0.103,80,F2_G1_geometric_error_false_water
+Marcelo,SWOT_verD_F2_G1_geometric_error_false_water,PIXC,0.17,92,134111.0,0.147,0.141,0.079,92,F2_G1_geometric_error_false_water
+Marcelo,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Filtered,0.21,56,7938.0,0.192,0.152,0.095,56,F2_G1_geometric_error_false_water
+Marcelo,SWOT_verD_F2_G1_geometric_error_false_water,PIXCVEC,0.13,55,47272.0,0.125,0.114,0.04,55,F2_G1_geometric_error_false_water
+Marcelo,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Merg/Mask,0.11,56,47713.0,0.088,0.096,0.069,56,F2_G1_geometric_error_false_water
+Marcelo,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Merg/Mask Filtered,0.2,54,7862.0,0.183,0.142,0.085,54,F2_G1_geometric_error_false_water
+Marcelo,SWOT_verD_F2_G1_geometric_error_false_water,LakeSP,0.19,47,,0.19,0.101,0.031,47,F2_G1_geometric_error_false_water
+Carrapateira,SWOT_verD_F2_G1_geometric_error_false_water,PIXC,0.09,92,43108.0,0.038,0.092,0.084,92,F2_G1_geometric_error_false_water
+Carrapateira,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Filtered,0.11,92,15855.0,0.068,0.096,0.08,92,F2_G1_geometric_error_false_water
+Carrapateira,SWOT_verD_F2_G1_geometric_error_false_water,PIXCVEC,0.1,92,33574.0,0.06,0.09,0.076,92,F2_G1_geometric_error_false_water
+Carrapateira,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Merg/Mask,0.09,92,27094.0,0.039,0.086,0.076,92,F2_G1_geometric_error_false_water
+Carrapateira,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Merg/Mask Filtered,0.1,91,15659.0,0.046,0.097,0.085,91,F2_G1_geometric_error_false_water
+Carrapateira,SWOT_verD_F2_G1_geometric_error_false_water,LakeSP,0.1,81,,0.069,0.087,0.07,81,F2_G1_geometric_error_false_water
+Varzea,SWOT_verD_F2_G1_geometric_error_false_water,PIXC,0.05,92,186970.0,0.033,0.045,0.031,92,F2_G1_geometric_error_false_water
+Varzea,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Filtered,0.04,92,106443.0,0.032,0.042,0.03,92,F2_G1_geometric_error_false_water
+Varzea,SWOT_verD_F2_G1_geometric_error_false_water,PIXCVEC,0.04,92,170510.0,0.034,0.045,0.027,92,F2_G1_geometric_error_false_water
+Varzea,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Merg/Mask,0.04,92,153346.0,0.033,0.043,0.03,92,F2_G1_geometric_error_false_water
+Varzea,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Merg/Mask Filtered,0.04,92,105804.0,0.032,0.043,0.03,92,F2_G1_geometric_error_false_water
+Varzea,SWOT_verD_F2_G1_geometric_error_false_water,LakeSP,0.07,80,,0.064,0.044,0.019,80,F2_G1_geometric_error_false_water
+Palmares,SWOT_verD_F2_G1_geometric_error_false_water,PIXC,0.17,91,787197.0,0.063,0.179,0.154,91,F2_G1_geometric_error_false_water
+Palmares,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Filtered,0.08,91,36003.0,0.071,0.072,0.034,91,F2_G1_geometric_error_false_water
+Palmares,SWOT_verD_F2_G1_geometric_error_false_water,PIXCVEC,0.11,91,259107.0,0.059,0.117,0.098,91,F2_G1_geometric_error_false_water
+Palmares,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Merg/Mask,0.11,91,296034.0,0.054,0.113,0.092,91,F2_G1_geometric_error_false_water
+Palmares,SWOT_verD_F2_G1_geometric_error_false_water,PIXC Merg/Mask Filtered,0.08,91,35903.0,0.071,0.072,0.035,91,F2_G1_geometric_error_false_water
+Palmares,SWOT_verD_F2_G1_geometric_error_false_water,LakeSP,0.13,80,,0.099,0.114,0.081,80,F2_G1_geometric_error_false_water
+Deserto,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC,0.57,92,13621.0,0.437,0.617,0.372,92,F3_G1_false_water_signal_degraded
+Deserto,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Filtered,0.09,19,1432.0,0.063,0.084,-0.064,19,F3_G1_false_water_signal_degraded
+Deserto,SWOT_verD_F3_G1_false_water_signal_degraded,PIXCVEC,0.11,21,2681.0,0.096,0.084,-0.05,21,F3_G1_false_water_signal_degraded
+Deserto,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Merg/Mask,0.08,18,2395.0,0.047,0.074,-0.061,18,F3_G1_false_water_signal_degraded
+Deserto,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Merg/Mask Filtered,0.09,18,1396.0,0.054,0.09,-0.07,18,F3_G1_false_water_signal_degraded
+Deserto,SWOT_verD_F3_G1_false_water_signal_degraded,LakeSP,0.13,16,,0.113,0.137,-0.065,16,F3_G1_false_water_signal_degraded
+Convento,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC,0.16,92,22447.0,0.115,0.137,0.107,92,F3_G1_false_water_signal_degraded
+Convento,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Filtered,0.1,65,6569.0,0.091,0.093,0.048,65,F3_G1_false_water_signal_degraded
+Convento,SWOT_verD_F3_G1_false_water_signal_degraded,PIXCVEC,0.09,41,7497.0,0.078,0.078,0.049,41,F3_G1_false_water_signal_degraded
+Convento,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Merg/Mask,0.08,42,6379.0,0.058,0.075,0.049,42,F3_G1_false_water_signal_degraded
+Convento,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Merg/Mask Filtered,0.07,41,5556.0,0.062,0.072,0.038,41,F3_G1_false_water_signal_degraded
+Convento,SWOT_verD_F3_G1_false_water_signal_degraded,LakeSP,1.7,38,,1.702,0.079,0.284,38,F3_G1_false_water_signal_degraded
+Violete,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC,0.21,92,41797.0,0.1,0.243,0.182,92,F3_G1_false_water_signal_degraded
+Violete,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Filtered,0.14,92,14321.0,0.118,0.112,0.071,92,F3_G1_false_water_signal_degraded
+Violete,SWOT_verD_F3_G1_false_water_signal_degraded,PIXCVEC,0.16,92,52757.0,0.105,0.159,0.127,92,F3_G1_false_water_signal_degraded
+Violete,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Merg/Mask,0.15,92,33491.0,0.1,0.167,0.111,92,F3_G1_false_water_signal_degraded
+Violete,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Merg/Mask Filtered,0.12,92,14304.0,0.115,0.1,0.034,92,F3_G1_false_water_signal_degraded
+Violete,SWOT_verD_F3_G1_false_water_signal_degraded,LakeSP,0.18,81,,0.14,0.166,0.115,81,F3_G1_false_water_signal_degraded
+Governo,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC,0.14,92,54217.0,0.112,0.1,0.092,92,F3_G1_false_water_signal_degraded
+Governo,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Filtered,0.13,90,22200.0,0.118,0.067,0.061,90,F3_G1_false_water_signal_degraded
+Governo,SWOT_verD_F3_G1_false_water_signal_degraded,PIXCVEC,0.21,90,49877.0,0.161,0.16,0.13,90,F3_G1_false_water_signal_degraded
+Governo,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Merg/Mask,0.17,88,29515.0,0.161,0.098,0.047,88,F3_G1_false_water_signal_degraded
+Governo,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Merg/Mask Filtered,0.17,89,21912.0,0.166,0.082,0.016,89,F3_G1_false_water_signal_degraded
+Governo,SWOT_verD_F3_G1_false_water_signal_degraded,LakeSP,0.19,80,,0.159,0.138,0.103,80,F3_G1_false_water_signal_degraded
+Marcelo,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC,0.17,92,134111.0,0.147,0.141,0.079,92,F3_G1_false_water_signal_degraded
+Marcelo,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Filtered,0.21,56,7938.0,0.192,0.152,0.095,56,F3_G1_false_water_signal_degraded
+Marcelo,SWOT_verD_F3_G1_false_water_signal_degraded,PIXCVEC,0.13,55,47272.0,0.125,0.114,0.04,55,F3_G1_false_water_signal_degraded
+Marcelo,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Merg/Mask,0.11,56,47713.0,0.088,0.096,0.069,56,F3_G1_false_water_signal_degraded
+Marcelo,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Merg/Mask Filtered,0.2,54,7862.0,0.183,0.142,0.085,54,F3_G1_false_water_signal_degraded
+Marcelo,SWOT_verD_F3_G1_false_water_signal_degraded,LakeSP,0.19,47,,0.19,0.101,0.031,47,F3_G1_false_water_signal_degraded
+Carrapateira,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC,0.09,92,43108.0,0.038,0.092,0.084,92,F3_G1_false_water_signal_degraded
+Carrapateira,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Filtered,0.11,92,15855.0,0.068,0.096,0.08,92,F3_G1_false_water_signal_degraded
+Carrapateira,SWOT_verD_F3_G1_false_water_signal_degraded,PIXCVEC,0.1,92,33574.0,0.06,0.09,0.076,92,F3_G1_false_water_signal_degraded
+Carrapateira,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Merg/Mask,0.09,92,27094.0,0.039,0.086,0.076,92,F3_G1_false_water_signal_degraded
+Carrapateira,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Merg/Mask Filtered,0.1,91,15659.0,0.046,0.097,0.085,91,F3_G1_false_water_signal_degraded
+Carrapateira,SWOT_verD_F3_G1_false_water_signal_degraded,LakeSP,0.1,81,,0.069,0.087,0.07,81,F3_G1_false_water_signal_degraded
+Varzea,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC,0.05,92,186970.0,0.033,0.045,0.031,92,F3_G1_false_water_signal_degraded
+Varzea,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Filtered,0.04,92,106427.0,0.032,0.042,0.03,92,F3_G1_false_water_signal_degraded
+Varzea,SWOT_verD_F3_G1_false_water_signal_degraded,PIXCVEC,0.04,92,170510.0,0.034,0.045,0.027,92,F3_G1_false_water_signal_degraded
+Varzea,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Merg/Mask,0.04,92,153346.0,0.033,0.043,0.03,92,F3_G1_false_water_signal_degraded
+Varzea,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Merg/Mask Filtered,0.04,92,105787.0,0.032,0.043,0.03,92,F3_G1_false_water_signal_degraded
+Varzea,SWOT_verD_F3_G1_false_water_signal_degraded,LakeSP,0.07,80,,0.064,0.044,0.019,80,F3_G1_false_water_signal_degraded
+Palmares,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC,0.17,91,787197.0,0.063,0.179,0.154,91,F3_G1_false_water_signal_degraded
+Palmares,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Filtered,0.08,91,36004.0,0.071,0.072,0.034,91,F3_G1_false_water_signal_degraded
+Palmares,SWOT_verD_F3_G1_false_water_signal_degraded,PIXCVEC,0.11,91,259107.0,0.059,0.117,0.098,91,F3_G1_false_water_signal_degraded
+Palmares,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Merg/Mask,0.11,91,296034.0,0.054,0.113,0.092,91,F3_G1_false_water_signal_degraded
+Palmares,SWOT_verD_F3_G1_false_water_signal_degraded,PIXC Merg/Mask Filtered,0.08,91,35904.0,0.071,0.072,0.035,91,F3_G1_false_water_signal_degraded
+Palmares,SWOT_verD_F3_G1_false_water_signal_degraded,LakeSP,0.13,80,,0.099,0.114,0.081,80,F3_G1_false_water_signal_degraded
+Deserto,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC,0.57,92,13621.0,0.437,0.617,0.372,92,F4_G2_interferometric_noise_50th
+Deserto,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Filtered,0.2,48,2741.0,0.191,0.164,-0.065,48,F4_G2_interferometric_noise_50th
+Deserto,SWOT_verD_F4_G2_interferometric_noise_50th,PIXCVEC,0.11,21,2681.0,0.096,0.084,-0.05,21,F4_G2_interferometric_noise_50th
+Deserto,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Merg/Mask,0.08,18,2395.0,0.047,0.074,-0.061,18,F4_G2_interferometric_noise_50th
+Deserto,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Merg/Mask Filtered,0.08,18,2362.0,0.046,0.073,-0.06,18,F4_G2_interferometric_noise_50th
+Deserto,SWOT_verD_F4_G2_interferometric_noise_50th,LakeSP,0.13,16,,0.113,0.137,-0.065,16,F4_G2_interferometric_noise_50th
+Convento,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC,0.16,92,22447.0,0.115,0.137,0.107,92,F4_G2_interferometric_noise_50th
+Convento,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Filtered,0.13,92,8086.0,0.117,0.116,0.064,92,F4_G2_interferometric_noise_50th
+Convento,SWOT_verD_F4_G2_interferometric_noise_50th,PIXCVEC,0.09,41,7497.0,0.078,0.078,0.049,41,F4_G2_interferometric_noise_50th
+Convento,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Merg/Mask,0.08,42,6379.0,0.058,0.075,0.049,42,F4_G2_interferometric_noise_50th
+Convento,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Merg/Mask Filtered,0.07,42,5808.0,0.06,0.074,0.044,42,F4_G2_interferometric_noise_50th
+Convento,SWOT_verD_F4_G2_interferometric_noise_50th,LakeSP,1.7,38,,1.702,0.079,0.284,38,F4_G2_interferometric_noise_50th
+Violete,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC,0.21,92,41797.0,0.1,0.243,0.182,92,F4_G2_interferometric_noise_50th
+Violete,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Filtered,0.13,92,23500.0,0.099,0.137,0.091,92,F4_G2_interferometric_noise_50th
+Violete,SWOT_verD_F4_G2_interferometric_noise_50th,PIXCVEC,0.16,92,52757.0,0.105,0.159,0.127,92,F4_G2_interferometric_noise_50th
+Violete,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Merg/Mask,0.15,92,33491.0,0.1,0.167,0.111,92,F4_G2_interferometric_noise_50th
+Violete,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Merg/Mask Filtered,0.13,92,23686.0,0.1,0.142,0.091,92,F4_G2_interferometric_noise_50th
+Violete,SWOT_verD_F4_G2_interferometric_noise_50th,LakeSP,0.18,81,,0.14,0.166,0.115,81,F4_G2_interferometric_noise_50th
+Governo,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC,0.14,92,54217.0,0.112,0.1,0.092,92,F4_G2_interferometric_noise_50th
+Governo,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Filtered,0.11,92,27922.0,0.094,0.067,0.058,92,F4_G2_interferometric_noise_50th
+Governo,SWOT_verD_F4_G2_interferometric_noise_50th,PIXCVEC,0.21,90,49877.0,0.161,0.16,0.13,90,F4_G2_interferometric_noise_50th
+Governo,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Merg/Mask,0.17,88,29515.0,0.161,0.098,0.047,88,F4_G2_interferometric_noise_50th
+Governo,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Merg/Mask Filtered,0.15,86,26529.0,0.148,0.071,0.03,86,F4_G2_interferometric_noise_50th
+Governo,SWOT_verD_F4_G2_interferometric_noise_50th,LakeSP,0.19,80,,0.159,0.138,0.103,80,F4_G2_interferometric_noise_50th
+Marcelo,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC,0.17,92,134111.0,0.147,0.141,0.079,92,F4_G2_interferometric_noise_50th
+Marcelo,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Filtered,0.21,68,43873.0,0.196,0.125,0.081,68,F4_G2_interferometric_noise_50th
+Marcelo,SWOT_verD_F4_G2_interferometric_noise_50th,PIXCVEC,0.13,55,47272.0,0.125,0.114,0.04,55,F4_G2_interferometric_noise_50th
+Marcelo,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Merg/Mask,0.11,56,47713.0,0.088,0.096,0.069,56,F4_G2_interferometric_noise_50th
+Marcelo,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Merg/Mask Filtered,0.15,56,42955.0,0.143,0.095,0.057,56,F4_G2_interferometric_noise_50th
+Marcelo,SWOT_verD_F4_G2_interferometric_noise_50th,LakeSP,0.19,47,,0.19,0.101,0.031,47,F4_G2_interferometric_noise_50th
+Carrapateira,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC,0.09,92,43108.0,0.038,0.092,0.084,92,F4_G2_interferometric_noise_50th
+Carrapateira,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Filtered,0.08,92,19736.0,0.036,0.088,0.077,92,F4_G2_interferometric_noise_50th
+Carrapateira,SWOT_verD_F4_G2_interferometric_noise_50th,PIXCVEC,0.1,92,33574.0,0.06,0.09,0.076,92,F4_G2_interferometric_noise_50th
+Carrapateira,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Merg/Mask,0.09,92,27094.0,0.039,0.086,0.076,92,F4_G2_interferometric_noise_50th
+Carrapateira,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Merg/Mask Filtered,0.09,92,18852.0,0.041,0.087,0.075,92,F4_G2_interferometric_noise_50th
+Carrapateira,SWOT_verD_F4_G2_interferometric_noise_50th,LakeSP,0.1,81,,0.069,0.087,0.07,81,F4_G2_interferometric_noise_50th
+Varzea,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC,0.05,92,186970.0,0.033,0.045,0.031,92,F4_G2_interferometric_noise_50th
+Varzea,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Filtered,0.05,92,105524.0,0.033,0.044,0.033,92,F4_G2_interferometric_noise_50th
+Varzea,SWOT_verD_F4_G2_interferometric_noise_50th,PIXCVEC,0.04,92,170510.0,0.034,0.045,0.027,92,F4_G2_interferometric_noise_50th
+Varzea,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Merg/Mask,0.04,92,153346.0,0.033,0.043,0.03,92,F4_G2_interferometric_noise_50th
+Varzea,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Merg/Mask Filtered,0.05,92,104950.0,0.033,0.044,0.032,92,F4_G2_interferometric_noise_50th
+Varzea,SWOT_verD_F4_G2_interferometric_noise_50th,LakeSP,0.07,80,,0.064,0.044,0.019,80,F4_G2_interferometric_noise_50th
+Palmares,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC,0.17,91,787197.0,0.063,0.179,0.154,91,F4_G2_interferometric_noise_50th
+Palmares,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Filtered,0.09,91,261501.0,0.051,0.092,0.079,91,F4_G2_interferometric_noise_50th
+Palmares,SWOT_verD_F4_G2_interferometric_noise_50th,PIXCVEC,0.11,91,259107.0,0.059,0.117,0.098,91,F4_G2_interferometric_noise_50th
+Palmares,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Merg/Mask,0.11,91,296034.0,0.054,0.113,0.092,91,F4_G2_interferometric_noise_50th
+Palmares,SWOT_verD_F4_G2_interferometric_noise_50th,PIXC Merg/Mask Filtered,0.09,91,242853.0,0.051,0.098,0.079,91,F4_G2_interferometric_noise_50th
+Palmares,SWOT_verD_F4_G2_interferometric_noise_50th,LakeSP,0.13,80,,0.099,0.114,0.081,80,F4_G2_interferometric_noise_50th
+Deserto,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC,0.57,92,13621.0,0.437,0.617,0.372,92,F5_G2_interferometric_noise_75th
+Deserto,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Filtered,0.31,83,3089.0,0.309,0.239,0.036,83,F5_G2_interferometric_noise_75th
+Deserto,SWOT_verD_F5_G2_interferometric_noise_75th,PIXCVEC,0.11,21,2681.0,0.096,0.084,-0.05,21,F5_G2_interferometric_noise_75th
+Deserto,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Merg/Mask,0.08,18,2395.0,0.047,0.074,-0.061,18,F5_G2_interferometric_noise_75th
+Deserto,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Merg/Mask Filtered,0.08,19,2394.0,0.046,0.081,-0.062,19,F5_G2_interferometric_noise_75th
+Deserto,SWOT_verD_F5_G2_interferometric_noise_75th,LakeSP,0.13,16,,0.113,0.137,-0.065,16,F5_G2_interferometric_noise_75th
+Convento,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC,0.16,92,22447.0,0.115,0.137,0.107,92,F5_G2_interferometric_noise_75th
+Convento,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Filtered,0.13,92,9292.0,0.106,0.121,0.076,92,F5_G2_interferometric_noise_75th
+Convento,SWOT_verD_F5_G2_interferometric_noise_75th,PIXCVEC,0.09,41,7497.0,0.078,0.078,0.049,41,F5_G2_interferometric_noise_75th
+Convento,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Merg/Mask,0.08,42,6379.0,0.058,0.075,0.049,42,F5_G2_interferometric_noise_75th
+Convento,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Merg/Mask Filtered,0.07,42,6144.0,0.059,0.074,0.046,42,F5_G2_interferometric_noise_75th
+Convento,SWOT_verD_F5_G2_interferometric_noise_75th,LakeSP,1.7,38,,1.702,0.079,0.284,38,F5_G2_interferometric_noise_75th
+Violete,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC,0.21,92,41797.0,0.1,0.243,0.182,92,F5_G2_interferometric_noise_75th
+Violete,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Filtered,0.15,92,31261.0,0.1,0.172,0.113,92,F5_G2_interferometric_noise_75th
+Violete,SWOT_verD_F5_G2_interferometric_noise_75th,PIXCVEC,0.16,92,52757.0,0.105,0.159,0.127,92,F5_G2_interferometric_noise_75th
+Violete,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Merg/Mask,0.15,92,33491.0,0.1,0.167,0.111,92,F5_G2_interferometric_noise_75th
+Violete,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Merg/Mask Filtered,0.15,92,31299.0,0.102,0.164,0.113,92,F5_G2_interferometric_noise_75th
+Violete,SWOT_verD_F5_G2_interferometric_noise_75th,LakeSP,0.18,81,,0.14,0.166,0.115,81,F5_G2_interferometric_noise_75th
+Governo,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC,0.14,92,54217.0,0.112,0.1,0.092,92,F5_G2_interferometric_noise_75th
+Governo,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Filtered,0.09,92,30000.0,0.074,0.07,0.057,92,F5_G2_interferometric_noise_75th
+Governo,SWOT_verD_F5_G2_interferometric_noise_75th,PIXCVEC,0.21,90,49877.0,0.161,0.16,0.13,90,F5_G2_interferometric_noise_75th
+Governo,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Merg/Mask,0.17,88,29515.0,0.161,0.098,0.047,88,F5_G2_interferometric_noise_75th
+Governo,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Merg/Mask Filtered,0.16,88,27942.0,0.155,0.08,0.034,88,F5_G2_interferometric_noise_75th
+Governo,SWOT_verD_F5_G2_interferometric_noise_75th,LakeSP,0.19,80,,0.159,0.138,0.103,80,F5_G2_interferometric_noise_75th
+Marcelo,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC,0.17,92,134111.0,0.147,0.141,0.079,92,F5_G2_interferometric_noise_75th
+Marcelo,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Filtered,0.2,88,50191.0,0.189,0.145,0.074,88,F5_G2_interferometric_noise_75th
+Marcelo,SWOT_verD_F5_G2_interferometric_noise_75th,PIXCVEC,0.13,55,47272.0,0.125,0.114,0.04,55,F5_G2_interferometric_noise_75th
+Marcelo,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Merg/Mask,0.11,56,47713.0,0.088,0.096,0.069,56,F5_G2_interferometric_noise_75th
+Marcelo,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Merg/Mask Filtered,0.12,56,47123.0,0.096,0.096,0.068,56,F5_G2_interferometric_noise_75th
+Marcelo,SWOT_verD_F5_G2_interferometric_noise_75th,LakeSP,0.19,47,,0.19,0.101,0.031,47,F5_G2_interferometric_noise_75th
+Carrapateira,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC,0.09,92,43108.0,0.038,0.092,0.084,92,F5_G2_interferometric_noise_75th
+Carrapateira,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Filtered,0.08,92,25028.0,0.035,0.087,0.077,92,F5_G2_interferometric_noise_75th
+Carrapateira,SWOT_verD_F5_G2_interferometric_noise_75th,PIXCVEC,0.1,92,33574.0,0.06,0.09,0.076,92,F5_G2_interferometric_noise_75th
+Carrapateira,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Merg/Mask,0.09,92,27094.0,0.039,0.086,0.076,92,F5_G2_interferometric_noise_75th
+Carrapateira,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Merg/Mask Filtered,0.08,92,23560.0,0.037,0.086,0.075,92,F5_G2_interferometric_noise_75th
+Carrapateira,SWOT_verD_F5_G2_interferometric_noise_75th,LakeSP,0.1,81,,0.069,0.087,0.07,81,F5_G2_interferometric_noise_75th
+Varzea,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC,0.05,92,186970.0,0.033,0.045,0.031,92,F5_G2_interferometric_noise_75th
+Varzea,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Filtered,0.04,92,122544.0,0.032,0.043,0.032,92,F5_G2_interferometric_noise_75th
+Varzea,SWOT_verD_F5_G2_interferometric_noise_75th,PIXCVEC,0.04,92,170510.0,0.034,0.045,0.027,92,F5_G2_interferometric_noise_75th
+Varzea,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Merg/Mask,0.04,92,153346.0,0.033,0.043,0.03,92,F5_G2_interferometric_noise_75th
+Varzea,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Merg/Mask Filtered,0.05,92,121861.0,0.033,0.043,0.031,92,F5_G2_interferometric_noise_75th
+Varzea,SWOT_verD_F5_G2_interferometric_noise_75th,LakeSP,0.07,80,,0.064,0.044,0.019,80,F5_G2_interferometric_noise_75th
+Palmares,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC,0.17,91,787197.0,0.063,0.179,0.154,91,F5_G2_interferometric_noise_75th
+Palmares,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Filtered,0.1,91,318060.0,0.053,0.105,0.089,91,F5_G2_interferometric_noise_75th
+Palmares,SWOT_verD_F5_G2_interferometric_noise_75th,PIXCVEC,0.11,91,259107.0,0.059,0.117,0.098,91,F5_G2_interferometric_noise_75th
+Palmares,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Merg/Mask,0.11,91,296034.0,0.054,0.113,0.092,91,F5_G2_interferometric_noise_75th
+Palmares,SWOT_verD_F5_G2_interferometric_noise_75th,PIXC Merg/Mask Filtered,0.1,91,290702.0,0.053,0.111,0.089,91,F5_G2_interferometric_noise_75th
+Palmares,SWOT_verD_F5_G2_interferometric_noise_75th,LakeSP,0.13,80,,0.099,0.114,0.081,80,F5_G2_interferometric_noise_75th
+Deserto,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC,0.57,92,13621.0,0.437,0.617,0.372,92,F6_G2_interf_noise_50th_signal_refinement
+Deserto,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Filtered,0.2,48,2632.0,0.183,0.159,-0.073,48,F6_G2_interf_noise_50th_signal_refinement
+Deserto,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXCVEC,0.11,21,2681.0,0.096,0.084,-0.05,21,F6_G2_interf_noise_50th_signal_refinement
+Deserto,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Merg/Mask,0.08,18,2395.0,0.047,0.074,-0.061,18,F6_G2_interf_noise_50th_signal_refinement
+Deserto,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Merg/Mask Filtered,0.08,18,2308.0,0.046,0.08,-0.06,18,F6_G2_interf_noise_50th_signal_refinement
+Deserto,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,LakeSP,0.13,16,,0.113,0.137,-0.065,16,F6_G2_interf_noise_50th_signal_refinement
+Convento,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC,0.16,92,22447.0,0.115,0.137,0.107,92,F6_G2_interf_noise_50th_signal_refinement
+Convento,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Filtered,0.13,92,7555.0,0.118,0.108,0.062,92,F6_G2_interf_noise_50th_signal_refinement
+Convento,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXCVEC,0.09,41,7497.0,0.078,0.078,0.049,41,F6_G2_interf_noise_50th_signal_refinement
+Convento,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Merg/Mask,0.08,42,6379.0,0.058,0.075,0.049,42,F6_G2_interf_noise_50th_signal_refinement
+Convento,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Merg/Mask Filtered,0.07,42,5591.0,0.059,0.071,0.042,42,F6_G2_interf_noise_50th_signal_refinement
+Convento,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,LakeSP,1.7,38,,1.702,0.079,0.284,38,F6_G2_interf_noise_50th_signal_refinement
+Violete,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC,0.21,92,41797.0,0.1,0.243,0.182,92,F6_G2_interf_noise_50th_signal_refinement
+Violete,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Filtered,0.14,92,17709.0,0.102,0.139,0.092,92,F6_G2_interf_noise_50th_signal_refinement
+Violete,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXCVEC,0.16,92,52757.0,0.105,0.159,0.127,92,F6_G2_interf_noise_50th_signal_refinement
+Violete,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Merg/Mask,0.15,92,33491.0,0.1,0.167,0.111,92,F6_G2_interf_noise_50th_signal_refinement
+Violete,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Merg/Mask Filtered,0.14,92,17866.0,0.106,0.145,0.094,92,F6_G2_interf_noise_50th_signal_refinement
+Violete,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,LakeSP,0.18,81,,0.14,0.166,0.115,81,F6_G2_interf_noise_50th_signal_refinement
+Governo,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC,0.14,92,54217.0,0.112,0.1,0.092,92,F6_G2_interf_noise_50th_signal_refinement
+Governo,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Filtered,0.12,92,27285.0,0.108,0.07,0.062,92,F6_G2_interf_noise_50th_signal_refinement
+Governo,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXCVEC,0.21,90,49877.0,0.161,0.16,0.13,90,F6_G2_interf_noise_50th_signal_refinement
+Governo,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Merg/Mask,0.17,88,29515.0,0.161,0.098,0.047,88,F6_G2_interf_noise_50th_signal_refinement
+Governo,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Merg/Mask Filtered,0.13,84,26016.0,0.128,0.075,0.039,84,F6_G2_interf_noise_50th_signal_refinement
+Governo,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,LakeSP,0.19,80,,0.159,0.138,0.103,80,F6_G2_interf_noise_50th_signal_refinement
+Marcelo,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC,0.17,92,134111.0,0.147,0.141,0.079,92,F6_G2_interf_noise_50th_signal_refinement
+Marcelo,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Filtered,0.19,64,38802.0,0.174,0.116,0.07,64,F6_G2_interf_noise_50th_signal_refinement
+Marcelo,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXCVEC,0.13,55,47272.0,0.125,0.114,0.04,55,F6_G2_interf_noise_50th_signal_refinement
+Marcelo,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Merg/Mask,0.11,56,47713.0,0.088,0.096,0.069,56,F6_G2_interf_noise_50th_signal_refinement
+Marcelo,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Merg/Mask Filtered,0.15,56,38179.0,0.143,0.094,0.054,56,F6_G2_interf_noise_50th_signal_refinement
+Marcelo,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,LakeSP,0.19,47,,0.19,0.101,0.031,47,F6_G2_interf_noise_50th_signal_refinement
+Carrapateira,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC,0.09,92,43108.0,0.038,0.092,0.084,92,F6_G2_interf_noise_50th_signal_refinement
+Carrapateira,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Filtered,0.08,92,18088.0,0.036,0.089,0.077,92,F6_G2_interf_noise_50th_signal_refinement
+Carrapateira,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXCVEC,0.1,92,33574.0,0.06,0.09,0.076,92,F6_G2_interf_noise_50th_signal_refinement
+Carrapateira,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Merg/Mask,0.09,92,27094.0,0.039,0.086,0.076,92,F6_G2_interf_noise_50th_signal_refinement
+Carrapateira,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Merg/Mask Filtered,0.08,92,17325.0,0.038,0.085,0.074,92,F6_G2_interf_noise_50th_signal_refinement
+Carrapateira,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,LakeSP,0.1,81,,0.069,0.087,0.07,81,F6_G2_interf_noise_50th_signal_refinement
+Varzea,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC,0.05,92,186970.0,0.033,0.045,0.031,92,F6_G2_interf_noise_50th_signal_refinement
+Varzea,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Filtered,0.05,92,98892.0,0.033,0.045,0.034,92,F6_G2_interf_noise_50th_signal_refinement
+Varzea,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXCVEC,0.04,92,170510.0,0.034,0.045,0.027,92,F6_G2_interf_noise_50th_signal_refinement
+Varzea,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Merg/Mask,0.04,92,153346.0,0.033,0.043,0.03,92,F6_G2_interf_noise_50th_signal_refinement
+Varzea,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Merg/Mask Filtered,0.05,92,98340.0,0.033,0.044,0.033,92,F6_G2_interf_noise_50th_signal_refinement
+Varzea,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,LakeSP,0.07,80,,0.064,0.044,0.019,80,F6_G2_interf_noise_50th_signal_refinement
+Palmares,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC,0.17,91,787197.0,0.063,0.179,0.154,91,F6_G2_interf_noise_50th_signal_refinement
+Palmares,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Filtered,0.09,91,212731.0,0.051,0.09,0.075,91,F6_G2_interf_noise_50th_signal_refinement
+Palmares,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXCVEC,0.11,91,259107.0,0.059,0.117,0.098,91,F6_G2_interf_noise_50th_signal_refinement
+Palmares,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Merg/Mask,0.11,91,296034.0,0.054,0.113,0.092,91,F6_G2_interf_noise_50th_signal_refinement
+Palmares,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,PIXC Merg/Mask Filtered,0.09,91,196391.0,0.051,0.092,0.076,91,F6_G2_interf_noise_50th_signal_refinement
+Palmares,SWOT_verD_F6_G2_interf_noise_50th_signal_refinement,LakeSP,0.13,80,,0.099,0.114,0.081,80,F6_G2_interf_noise_50th_signal_refinement
+Deserto,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC,0.57,92,13621.0,0.437,0.617,0.372,92,F7_G2_interferometric_noise_25th
+Deserto,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Filtered,0.14,40,2532.0,0.142,0.121,-0.029,40,F7_G2_interferometric_noise_25th
+Deserto,SWOT_verD_F7_G2_interferometric_noise_25th,PIXCVEC,0.11,21,2681.0,0.096,0.084,-0.05,21,F7_G2_interferometric_noise_25th
+Deserto,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Merg/Mask,0.08,18,2395.0,0.047,0.074,-0.061,18,F7_G2_interferometric_noise_25th
+Deserto,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Merg/Mask Filtered,0.08,18,2276.0,0.046,0.077,-0.061,18,F7_G2_interferometric_noise_25th
+Deserto,SWOT_verD_F7_G2_interferometric_noise_25th,LakeSP,0.13,16,,0.113,0.137,-0.065,16,F7_G2_interferometric_noise_25th
+Convento,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC,0.16,92,22447.0,0.115,0.137,0.107,92,F7_G2_interferometric_noise_25th
+Convento,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Filtered,0.14,91,5894.0,0.13,0.108,0.051,91,F7_G2_interferometric_noise_25th
+Convento,SWOT_verD_F7_G2_interferometric_noise_25th,PIXCVEC,0.09,41,7497.0,0.078,0.078,0.049,41,F7_G2_interferometric_noise_25th
+Convento,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Merg/Mask,0.08,42,6379.0,0.058,0.075,0.049,42,F7_G2_interferometric_noise_25th
+Convento,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Merg/Mask Filtered,0.07,42,4982.0,0.06,0.075,0.036,42,F7_G2_interferometric_noise_25th
+Convento,SWOT_verD_F7_G2_interferometric_noise_25th,LakeSP,1.7,38,,1.702,0.079,0.284,38,F7_G2_interferometric_noise_25th
+Violete,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC,0.21,92,41797.0,0.1,0.243,0.182,92,F7_G2_interferometric_noise_25th
+Violete,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Filtered,0.13,92,11290.0,0.111,0.102,0.071,92,F7_G2_interferometric_noise_25th
+Violete,SWOT_verD_F7_G2_interferometric_noise_25th,PIXCVEC,0.16,92,52757.0,0.105,0.159,0.127,92,F7_G2_interferometric_noise_25th
+Violete,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Merg/Mask,0.15,92,33491.0,0.1,0.167,0.111,92,F7_G2_interferometric_noise_25th
+Violete,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Merg/Mask Filtered,0.13,92,11356.0,0.112,0.107,0.07,92,F7_G2_interferometric_noise_25th
+Violete,SWOT_verD_F7_G2_interferometric_noise_25th,LakeSP,0.18,81,,0.14,0.166,0.115,81,F7_G2_interferometric_noise_25th
+Governo,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC,0.14,92,54217.0,0.112,0.1,0.092,92,F7_G2_interferometric_noise_25th
+Governo,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Filtered,0.08,85,25163.0,0.066,0.062,0.041,85,F7_G2_interferometric_noise_25th
+Governo,SWOT_verD_F7_G2_interferometric_noise_25th,PIXCVEC,0.21,90,49877.0,0.161,0.16,0.13,90,F7_G2_interferometric_noise_25th
+Governo,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Merg/Mask,0.17,88,29515.0,0.161,0.098,0.047,88,F7_G2_interferometric_noise_25th
+Governo,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Merg/Mask Filtered,0.1,80,24379.0,0.094,0.063,0.03,80,F7_G2_interferometric_noise_25th
+Governo,SWOT_verD_F7_G2_interferometric_noise_25th,LakeSP,0.19,80,,0.159,0.138,0.103,80,F7_G2_interferometric_noise_25th
+Marcelo,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC,0.17,92,134111.0,0.147,0.141,0.079,92,F7_G2_interferometric_noise_25th
+Marcelo,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Filtered,0.14,56,36712.0,0.1,0.102,0.097,56,F7_G2_interferometric_noise_25th
+Marcelo,SWOT_verD_F7_G2_interferometric_noise_25th,PIXCVEC,0.13,55,47272.0,0.125,0.114,0.04,55,F7_G2_interferometric_noise_25th
+Marcelo,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Merg/Mask,0.11,56,47713.0,0.088,0.096,0.069,56,F7_G2_interferometric_noise_25th
+Marcelo,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Merg/Mask Filtered,0.11,53,36168.0,0.074,0.093,0.081,53,F7_G2_interferometric_noise_25th
+Marcelo,SWOT_verD_F7_G2_interferometric_noise_25th,LakeSP,0.19,47,,0.19,0.101,0.031,47,F7_G2_interferometric_noise_25th
+Carrapateira,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC,0.09,92,43108.0,0.038,0.092,0.084,92,F7_G2_interferometric_noise_25th
+Carrapateira,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Filtered,0.08,92,14672.0,0.04,0.088,0.074,92,F7_G2_interferometric_noise_25th
+Carrapateira,SWOT_verD_F7_G2_interferometric_noise_25th,PIXCVEC,0.1,92,33574.0,0.06,0.09,0.076,92,F7_G2_interferometric_noise_25th
+Carrapateira,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Merg/Mask,0.09,92,27094.0,0.039,0.086,0.076,92,F7_G2_interferometric_noise_25th
+Carrapateira,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Merg/Mask Filtered,0.08,92,14302.0,0.043,0.088,0.073,92,F7_G2_interferometric_noise_25th
+Carrapateira,SWOT_verD_F7_G2_interferometric_noise_25th,LakeSP,0.1,81,,0.069,0.087,0.07,81,F7_G2_interferometric_noise_25th
+Varzea,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC,0.05,92,186970.0,0.033,0.045,0.031,92,F7_G2_interferometric_noise_25th
+Varzea,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Filtered,0.05,92,89103.0,0.033,0.045,0.033,92,F7_G2_interferometric_noise_25th
+Varzea,SWOT_verD_F7_G2_interferometric_noise_25th,PIXCVEC,0.04,92,170510.0,0.034,0.045,0.027,92,F7_G2_interferometric_noise_25th
+Varzea,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Merg/Mask,0.04,92,153346.0,0.033,0.043,0.03,92,F7_G2_interferometric_noise_25th
+Varzea,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Merg/Mask Filtered,0.05,92,88749.0,0.033,0.044,0.032,92,F7_G2_interferometric_noise_25th
+Varzea,SWOT_verD_F7_G2_interferometric_noise_25th,LakeSP,0.07,80,,0.064,0.044,0.019,80,F7_G2_interferometric_noise_25th
+Palmares,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC,0.17,91,787197.0,0.063,0.179,0.154,91,F7_G2_interferometric_noise_25th
+Palmares,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Filtered,0.08,91,134999.0,0.048,0.075,0.062,91,F7_G2_interferometric_noise_25th
+Palmares,SWOT_verD_F7_G2_interferometric_noise_25th,PIXCVEC,0.11,91,259107.0,0.059,0.117,0.098,91,F7_G2_interferometric_noise_25th
+Palmares,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Merg/Mask,0.11,91,296034.0,0.054,0.113,0.092,91,F7_G2_interferometric_noise_25th
+Palmares,SWOT_verD_F7_G2_interferometric_noise_25th,PIXC Merg/Mask Filtered,0.08,91,128676.0,0.048,0.076,0.063,91,F7_G2_interferometric_noise_25th
+Palmares,SWOT_verD_F7_G2_interferometric_noise_25th,LakeSP,0.13,80,,0.099,0.114,0.081,80,F7_G2_interferometric_noise_25th
+Deserto,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC,0.57,92,13621.0,0.437,0.617,0.372,92,F8_G3_interf_noise_50th_geometry_error
+Deserto,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Filtered,0.07,21,2420.0,0.044,0.08,-0.06,21,F8_G3_interf_noise_50th_geometry_error
+Deserto,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXCVEC,0.11,21,2681.0,0.096,0.084,-0.05,21,F8_G3_interf_noise_50th_geometry_error
+Deserto,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Merg/Mask,0.08,18,2395.0,0.047,0.074,-0.061,18,F8_G3_interf_noise_50th_geometry_error
+Deserto,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Merg/Mask Filtered,0.07,18,2360.0,0.046,0.073,-0.06,18,F8_G3_interf_noise_50th_geometry_error
+Deserto,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,LakeSP,0.13,16,,0.113,0.137,-0.065,16,F8_G3_interf_noise_50th_geometry_error
+Convento,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC,0.16,92,22447.0,0.115,0.137,0.107,92,F8_G3_interf_noise_50th_geometry_error
+Convento,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Filtered,0.1,65,6702.0,0.092,0.095,0.045,65,F8_G3_interf_noise_50th_geometry_error
+Convento,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXCVEC,0.09,41,7497.0,0.078,0.078,0.049,41,F8_G3_interf_noise_50th_geometry_error
+Convento,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Merg/Mask,0.08,42,6379.0,0.058,0.075,0.049,42,F8_G3_interf_noise_50th_geometry_error
+Convento,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Merg/Mask Filtered,0.07,41,5704.0,0.061,0.071,0.043,41,F8_G3_interf_noise_50th_geometry_error
+Convento,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,LakeSP,1.7,38,,1.702,0.079,0.284,38,F8_G3_interf_noise_50th_geometry_error
+Violete,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC,0.21,92,41797.0,0.1,0.243,0.182,92,F8_G3_interf_noise_50th_geometry_error
+Violete,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Filtered,0.13,92,23235.0,0.099,0.14,0.091,92,F8_G3_interf_noise_50th_geometry_error
+Violete,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXCVEC,0.16,92,52757.0,0.105,0.159,0.127,92,F8_G3_interf_noise_50th_geometry_error
+Violete,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Merg/Mask,0.15,92,33491.0,0.1,0.167,0.111,92,F8_G3_interf_noise_50th_geometry_error
+Violete,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Merg/Mask Filtered,0.14,92,23400.0,0.101,0.143,0.091,92,F8_G3_interf_noise_50th_geometry_error
+Violete,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,LakeSP,0.18,81,,0.14,0.166,0.115,81,F8_G3_interf_noise_50th_geometry_error
+Governo,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC,0.14,92,54217.0,0.112,0.1,0.092,92,F8_G3_interf_noise_50th_geometry_error
+Governo,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Filtered,0.13,90,27073.0,0.108,0.071,0.075,90,F8_G3_interf_noise_50th_geometry_error
+Governo,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXCVEC,0.21,90,49877.0,0.161,0.16,0.13,90,F8_G3_interf_noise_50th_geometry_error
+Governo,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Merg/Mask,0.17,88,29515.0,0.161,0.098,0.047,88,F8_G3_interf_noise_50th_geometry_error
+Governo,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Merg/Mask Filtered,0.15,86,26297.0,0.152,0.075,0.031,86,F8_G3_interf_noise_50th_geometry_error
+Governo,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,LakeSP,0.19,80,,0.159,0.138,0.103,80,F8_G3_interf_noise_50th_geometry_error
+Marcelo,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC,0.17,92,134111.0,0.147,0.141,0.079,92,F8_G3_interf_noise_50th_geometry_error
+Marcelo,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Filtered,0.17,61,43448.0,0.151,0.11,0.072,61,F8_G3_interf_noise_50th_geometry_error
+Marcelo,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXCVEC,0.13,55,47272.0,0.125,0.114,0.04,55,F8_G3_interf_noise_50th_geometry_error
+Marcelo,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Merg/Mask,0.11,56,47713.0,0.088,0.096,0.069,56,F8_G3_interf_noise_50th_geometry_error
+Marcelo,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Merg/Mask Filtered,0.15,56,42955.0,0.143,0.095,0.057,56,F8_G3_interf_noise_50th_geometry_error
+Marcelo,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,LakeSP,0.19,47,,0.19,0.101,0.031,47,F8_G3_interf_noise_50th_geometry_error
+Carrapateira,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC,0.09,92,43108.0,0.038,0.092,0.084,92,F8_G3_interf_noise_50th_geometry_error
+Carrapateira,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Filtered,0.09,91,18521.0,0.038,0.09,0.079,91,F8_G3_interf_noise_50th_geometry_error
+Carrapateira,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXCVEC,0.1,92,33574.0,0.06,0.09,0.076,92,F8_G3_interf_noise_50th_geometry_error
+Carrapateira,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Merg/Mask,0.09,92,27094.0,0.039,0.086,0.076,92,F8_G3_interf_noise_50th_geometry_error
+Carrapateira,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Merg/Mask Filtered,0.09,91,18052.0,0.04,0.089,0.078,91,F8_G3_interf_noise_50th_geometry_error
+Carrapateira,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,LakeSP,0.1,81,,0.069,0.087,0.07,81,F8_G3_interf_noise_50th_geometry_error
+Varzea,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC,0.05,92,186970.0,0.033,0.045,0.031,92,F8_G3_interf_noise_50th_geometry_error
+Varzea,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Filtered,0.05,92,98640.0,0.033,0.045,0.034,92,F8_G3_interf_noise_50th_geometry_error
+Varzea,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXCVEC,0.04,92,170510.0,0.034,0.045,0.027,92,F8_G3_interf_noise_50th_geometry_error
+Varzea,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Merg/Mask,0.04,92,153346.0,0.033,0.043,0.03,92,F8_G3_interf_noise_50th_geometry_error
+Varzea,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Merg/Mask Filtered,0.05,92,98121.0,0.033,0.045,0.033,92,F8_G3_interf_noise_50th_geometry_error
+Varzea,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,LakeSP,0.07,80,,0.064,0.044,0.019,80,F8_G3_interf_noise_50th_geometry_error
+Palmares,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC,0.17,91,787197.0,0.063,0.179,0.154,91,F8_G3_interf_noise_50th_geometry_error
+Palmares,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Filtered,0.09,91,246419.0,0.051,0.096,0.079,91,F8_G3_interf_noise_50th_geometry_error
+Palmares,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXCVEC,0.11,91,259107.0,0.059,0.117,0.098,91,F8_G3_interf_noise_50th_geometry_error
+Palmares,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Merg/Mask,0.11,91,296034.0,0.054,0.113,0.092,91,F8_G3_interf_noise_50th_geometry_error
+Palmares,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,PIXC Merg/Mask Filtered,0.09,91,242819.0,0.051,0.098,0.079,91,F8_G3_interf_noise_50th_geometry_error
+Palmares,SWOT_verD_F8_G3_interf_noise_50th_geometry_error,LakeSP,0.13,80,,0.099,0.114,0.081,80,F8_G3_interf_noise_50th_geometry_error
+Deserto,SWOT_verD_F9_G3_f8_false_water,PIXC,0.57,92,13621.0,0.437,0.617,0.372,92,F9_G3_f8_false_water
+Deserto,SWOT_verD_F9_G3_f8_false_water,PIXC Filtered,0.09,19,1415.0,0.06,0.083,-0.065,19,F9_G3_f8_false_water
+Deserto,SWOT_verD_F9_G3_f8_false_water,PIXCVEC,0.11,21,2681.0,0.096,0.084,-0.05,21,F9_G3_f8_false_water
+Deserto,SWOT_verD_F9_G3_f8_false_water,PIXC Merg/Mask,0.08,18,2395.0,0.047,0.074,-0.061,18,F9_G3_f8_false_water
+Deserto,SWOT_verD_F9_G3_f8_false_water,PIXC Merg/Mask Filtered,0.09,18,1390.0,0.053,0.087,-0.069,18,F9_G3_f8_false_water
+Deserto,SWOT_verD_F9_G3_f8_false_water,LakeSP,0.13,16,,0.113,0.137,-0.065,16,F9_G3_f8_false_water
+Convento,SWOT_verD_F9_G3_f8_false_water,PIXC,0.16,92,22447.0,0.115,0.137,0.107,92,F9_G3_f8_false_water
+Convento,SWOT_verD_F9_G3_f8_false_water,PIXC Filtered,0.11,65,6144.0,0.095,0.09,0.046,65,F9_G3_f8_false_water
+Convento,SWOT_verD_F9_G3_f8_false_water,PIXCVEC,0.09,41,7497.0,0.078,0.078,0.049,41,F9_G3_f8_false_water
+Convento,SWOT_verD_F9_G3_f8_false_water,PIXC Merg/Mask,0.08,42,6379.0,0.058,0.075,0.049,42,F9_G3_f8_false_water
+Convento,SWOT_verD_F9_G3_f8_false_water,PIXC Merg/Mask Filtered,0.07,41,5328.0,0.059,0.072,0.038,41,F9_G3_f8_false_water
+Convento,SWOT_verD_F9_G3_f8_false_water,LakeSP,1.7,38,,1.702,0.079,0.284,38,F9_G3_f8_false_water
+Violete,SWOT_verD_F9_G3_f8_false_water,PIXC,0.21,92,41797.0,0.1,0.243,0.182,92,F9_G3_f8_false_water
+Violete,SWOT_verD_F9_G3_f8_false_water,PIXC Filtered,0.13,92,11588.0,0.117,0.101,0.057,92,F9_G3_f8_false_water
+Violete,SWOT_verD_F9_G3_f8_false_water,PIXCVEC,0.16,92,52757.0,0.105,0.159,0.127,92,F9_G3_f8_false_water
+Violete,SWOT_verD_F9_G3_f8_false_water,PIXC Merg/Mask,0.15,92,33491.0,0.1,0.167,0.111,92,F9_G3_f8_false_water
+Violete,SWOT_verD_F9_G3_f8_false_water,PIXC Merg/Mask Filtered,0.12,92,11674.0,0.118,0.099,0.03,92,F9_G3_f8_false_water
+Violete,SWOT_verD_F9_G3_f8_false_water,LakeSP,0.18,81,,0.14,0.166,0.115,81,F9_G3_f8_false_water
+Governo,SWOT_verD_F9_G3_f8_false_water,PIXC,0.14,92,54217.0,0.112,0.1,0.092,92,F9_G3_f8_false_water
+Governo,SWOT_verD_F9_G3_f8_false_water,PIXC Filtered,0.13,87,21387.0,0.12,0.067,0.058,87,F9_G3_f8_false_water
+Governo,SWOT_verD_F9_G3_f8_false_water,PIXCVEC,0.21,90,49877.0,0.161,0.16,0.13,90,F9_G3_f8_false_water
+Governo,SWOT_verD_F9_G3_f8_false_water,PIXC Merg/Mask,0.17,88,29515.0,0.161,0.098,0.047,88,F9_G3_f8_false_water
+Governo,SWOT_verD_F9_G3_f8_false_water,PIXC Merg/Mask Filtered,0.15,85,21085.0,0.153,0.069,0.019,85,F9_G3_f8_false_water
+Governo,SWOT_verD_F9_G3_f8_false_water,LakeSP,0.19,80,,0.159,0.138,0.103,80,F9_G3_f8_false_water
+Marcelo,SWOT_verD_F9_G3_f8_false_water,PIXC,0.17,92,134111.0,0.147,0.141,0.079,92,F9_G3_f8_false_water
+Marcelo,SWOT_verD_F9_G3_f8_false_water,PIXC Filtered,0.14,52,7438.0,0.123,0.13,0.078,52,F9_G3_f8_false_water
+Marcelo,SWOT_verD_F9_G3_f8_false_water,PIXCVEC,0.13,55,47272.0,0.125,0.114,0.04,55,F9_G3_f8_false_water
+Marcelo,SWOT_verD_F9_G3_f8_false_water,PIXC Merg/Mask,0.11,56,47713.0,0.088,0.096,0.069,56,F9_G3_f8_false_water
+Marcelo,SWOT_verD_F9_G3_f8_false_water,PIXC Merg/Mask Filtered,0.15,52,7415.0,0.126,0.13,0.08,52,F9_G3_f8_false_water
+Marcelo,SWOT_verD_F9_G3_f8_false_water,LakeSP,0.19,47,,0.19,0.101,0.031,47,F9_G3_f8_false_water
+Carrapateira,SWOT_verD_F9_G3_f8_false_water,PIXC,0.09,92,43108.0,0.038,0.092,0.084,92,F9_G3_f8_false_water
+Carrapateira,SWOT_verD_F9_G3_f8_false_water,PIXC Filtered,0.1,91,13823.0,0.055,0.096,0.083,91,F9_G3_f8_false_water
+Carrapateira,SWOT_verD_F9_G3_f8_false_water,PIXCVEC,0.1,92,33574.0,0.06,0.09,0.076,92,F9_G3_f8_false_water
+Carrapateira,SWOT_verD_F9_G3_f8_false_water,PIXC Merg/Mask,0.09,92,27094.0,0.039,0.086,0.076,92,F9_G3_f8_false_water
+Carrapateira,SWOT_verD_F9_G3_f8_false_water,PIXC Merg/Mask Filtered,0.1,91,13632.0,0.056,0.097,0.083,91,F9_G3_f8_false_water
+Carrapateira,SWOT_verD_F9_G3_f8_false_water,LakeSP,0.1,81,,0.069,0.087,0.07,81,F9_G3_f8_false_water
+Varzea,SWOT_verD_F9_G3_f8_false_water,PIXC,0.05,92,186970.0,0.033,0.045,0.031,92,F9_G3_f8_false_water
+Varzea,SWOT_verD_F9_G3_f8_false_water,PIXC Filtered,0.05,92,97007.0,0.033,0.044,0.033,92,F9_G3_f8_false_water
+Varzea,SWOT_verD_F9_G3_f8_false_water,PIXCVEC,0.04,92,170510.0,0.034,0.045,0.027,92,F9_G3_f8_false_water
+Varzea,SWOT_verD_F9_G3_f8_false_water,PIXC Merg/Mask,0.04,92,153346.0,0.033,0.043,0.03,92,F9_G3_f8_false_water
+Varzea,SWOT_verD_F9_G3_f8_false_water,PIXC Merg/Mask Filtered,0.05,92,96657.0,0.033,0.045,0.033,92,F9_G3_f8_false_water
+Varzea,SWOT_verD_F9_G3_f8_false_water,LakeSP,0.07,80,,0.064,0.044,0.019,80,F9_G3_f8_false_water
+Palmares,SWOT_verD_F9_G3_f8_false_water,PIXC,0.17,91,787197.0,0.063,0.179,0.154,91,F9_G3_f8_false_water
+Palmares,SWOT_verD_F9_G3_f8_false_water,PIXC Filtered,0.08,91,34495.0,0.073,0.077,0.038,91,F9_G3_f8_false_water
+Palmares,SWOT_verD_F9_G3_f8_false_water,PIXCVEC,0.11,91,259107.0,0.059,0.117,0.098,91,F9_G3_f8_false_water
+Palmares,SWOT_verD_F9_G3_f8_false_water,PIXC Merg/Mask,0.11,91,296034.0,0.054,0.113,0.092,91,F9_G3_f8_false_water
+Palmares,SWOT_verD_F9_G3_f8_false_water,PIXC Merg/Mask Filtered,0.08,91,34396.0,0.072,0.074,0.039,91,F9_G3_f8_false_water
+Palmares,SWOT_verD_F9_G3_f8_false_water,LakeSP,0.13,80,,0.099,0.114,0.081,80,F9_G3_f8_false_water
+Deserto,SWOT_verD_F10_G3_f9_signal_refinement,PIXC,0.57,92,13621.0,0.437,0.617,0.372,92,F10_G3_f9_signal_refinement
+Deserto,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Filtered,0.09,21,1388.0,0.056,0.089,-0.068,21,F10_G3_f9_signal_refinement
+Deserto,SWOT_verD_F10_G3_f9_signal_refinement,PIXCVEC,0.11,21,2681.0,0.096,0.084,-0.05,21,F10_G3_f9_signal_refinement
+Deserto,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Merg/Mask,0.08,18,2395.0,0.047,0.074,-0.061,18,F10_G3_f9_signal_refinement
+Deserto,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Merg/Mask Filtered,0.09,18,1364.0,0.057,0.089,-0.071,18,F10_G3_f9_signal_refinement
+Deserto,SWOT_verD_F10_G3_f9_signal_refinement,LakeSP,0.13,16,,0.113,0.137,-0.065,16,F10_G3_f9_signal_refinement
+Convento,SWOT_verD_F10_G3_f9_signal_refinement,PIXC,0.16,92,22447.0,0.115,0.137,0.107,92,F10_G3_f9_signal_refinement
+Convento,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Filtered,0.11,65,5824.0,0.097,0.089,0.044,65,F10_G3_f9_signal_refinement
+Convento,SWOT_verD_F10_G3_f9_signal_refinement,PIXCVEC,0.09,41,7497.0,0.078,0.078,0.049,41,F10_G3_f9_signal_refinement
+Convento,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Merg/Mask,0.08,42,6379.0,0.058,0.075,0.049,42,F10_G3_f9_signal_refinement
+Convento,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Merg/Mask Filtered,0.07,41,5168.0,0.059,0.07,0.036,41,F10_G3_f9_signal_refinement
+Convento,SWOT_verD_F10_G3_f9_signal_refinement,LakeSP,1.7,38,,1.702,0.079,0.284,38,F10_G3_f9_signal_refinement
+Violete,SWOT_verD_F10_G3_f9_signal_refinement,PIXC,0.21,92,41797.0,0.1,0.243,0.182,92,F10_G3_f9_signal_refinement
+Violete,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Filtered,0.14,92,8702.0,0.13,0.101,0.056,92,F10_G3_f9_signal_refinement
+Violete,SWOT_verD_F10_G3_f9_signal_refinement,PIXCVEC,0.16,92,52757.0,0.105,0.159,0.127,92,F10_G3_f9_signal_refinement
+Violete,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Merg/Mask,0.15,92,33491.0,0.1,0.167,0.111,92,F10_G3_f9_signal_refinement
+Violete,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Merg/Mask Filtered,0.13,91,8764.0,0.125,0.107,0.031,91,F10_G3_f9_signal_refinement
+Violete,SWOT_verD_F10_G3_f9_signal_refinement,LakeSP,0.18,81,,0.14,0.166,0.115,81,F10_G3_f9_signal_refinement
+Governo,SWOT_verD_F10_G3_f9_signal_refinement,PIXC,0.14,92,54217.0,0.112,0.1,0.092,92,F10_G3_f9_signal_refinement
+Governo,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Filtered,0.14,86,21131.0,0.125,0.064,0.056,86,F10_G3_f9_signal_refinement
+Governo,SWOT_verD_F10_G3_f9_signal_refinement,PIXCVEC,0.21,90,49877.0,0.161,0.16,0.13,90,F10_G3_f9_signal_refinement
+Governo,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Merg/Mask,0.17,88,29515.0,0.161,0.098,0.047,88,F10_G3_f9_signal_refinement
+Governo,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Merg/Mask Filtered,0.14,82,20846.0,0.137,0.068,0.028,82,F10_G3_f9_signal_refinement
+Governo,SWOT_verD_F10_G3_f9_signal_refinement,LakeSP,0.19,80,,0.159,0.138,0.103,80,F10_G3_f9_signal_refinement
+Marcelo,SWOT_verD_F10_G3_f9_signal_refinement,PIXC,0.17,92,134111.0,0.147,0.141,0.079,92,F10_G3_f9_signal_refinement
+Marcelo,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Filtered,0.19,53,6891.0,0.193,0.12,0.036,53,F10_G3_f9_signal_refinement
+Marcelo,SWOT_verD_F10_G3_f9_signal_refinement,PIXCVEC,0.13,55,47272.0,0.125,0.114,0.04,55,F10_G3_f9_signal_refinement
+Marcelo,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Merg/Mask,0.11,56,47713.0,0.088,0.096,0.069,56,F10_G3_f9_signal_refinement
+Marcelo,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Merg/Mask Filtered,0.2,53,6880.0,0.196,0.12,0.037,53,F10_G3_f9_signal_refinement
+Marcelo,SWOT_verD_F10_G3_f9_signal_refinement,LakeSP,0.19,47,,0.19,0.101,0.031,47,F10_G3_f9_signal_refinement
+Carrapateira,SWOT_verD_F10_G3_f9_signal_refinement,PIXC,0.09,92,43108.0,0.038,0.092,0.084,92,F10_G3_f9_signal_refinement
+Carrapateira,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Filtered,0.1,91,13137.0,0.061,0.095,0.083,91,F10_G3_f9_signal_refinement
+Carrapateira,SWOT_verD_F10_G3_f9_signal_refinement,PIXCVEC,0.1,92,33574.0,0.06,0.09,0.076,92,F10_G3_f9_signal_refinement
+Carrapateira,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Merg/Mask,0.09,92,27094.0,0.039,0.086,0.076,92,F10_G3_f9_signal_refinement
+Carrapateira,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Merg/Mask Filtered,0.1,91,12960.0,0.062,0.095,0.082,91,F10_G3_f9_signal_refinement
+Carrapateira,SWOT_verD_F10_G3_f9_signal_refinement,LakeSP,0.1,81,,0.069,0.087,0.07,81,F10_G3_f9_signal_refinement
+Varzea,SWOT_verD_F10_G3_f9_signal_refinement,PIXC,0.05,92,186970.0,0.033,0.045,0.031,92,F10_G3_f9_signal_refinement
+Varzea,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Filtered,0.05,92,94779.0,0.033,0.044,0.033,92,F10_G3_f9_signal_refinement
+Varzea,SWOT_verD_F10_G3_f9_signal_refinement,PIXCVEC,0.04,92,170510.0,0.034,0.045,0.027,92,F10_G3_f9_signal_refinement
+Varzea,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Merg/Mask,0.04,92,153346.0,0.033,0.043,0.03,92,F10_G3_f9_signal_refinement
+Varzea,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Merg/Mask Filtered,0.05,92,94465.0,0.034,0.044,0.033,92,F10_G3_f9_signal_refinement
+Varzea,SWOT_verD_F10_G3_f9_signal_refinement,LakeSP,0.07,80,,0.064,0.044,0.019,80,F10_G3_f9_signal_refinement
+Palmares,SWOT_verD_F10_G3_f9_signal_refinement,PIXC,0.17,91,787197.0,0.063,0.179,0.154,91,F10_G3_f9_signal_refinement
+Palmares,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Filtered,0.09,91,32683.0,0.076,0.072,0.041,91,F10_G3_f9_signal_refinement
+Palmares,SWOT_verD_F10_G3_f9_signal_refinement,PIXCVEC,0.11,91,259107.0,0.059,0.117,0.098,91,F10_G3_f9_signal_refinement
+Palmares,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Merg/Mask,0.11,91,296034.0,0.054,0.113,0.092,91,F10_G3_f9_signal_refinement
+Palmares,SWOT_verD_F10_G3_f9_signal_refinement,PIXC Merg/Mask Filtered,0.09,91,32598.0,0.076,0.072,0.042,91,F10_G3_f9_signal_refinement
+Palmares,SWOT_verD_F10_G3_f9_signal_refinement,LakeSP,0.13,80,,0.099,0.114,0.081,80,F10_G3_f9_signal_refinement
+Deserto,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC,0.57,92,13621.0,0.437,0.617,0.372,92,F11_G3_f10_low_coherent_weak_radar_conditions
+Deserto,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Filtered,0.09,21,1388.0,0.056,0.089,-0.068,21,F11_G3_f10_low_coherent_weak_radar_conditions
+Deserto,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXCVEC,0.11,21,2681.0,0.096,0.084,-0.05,21,F11_G3_f10_low_coherent_weak_radar_conditions
+Deserto,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Merg/Mask,0.08,18,2395.0,0.047,0.074,-0.061,18,F11_G3_f10_low_coherent_weak_radar_conditions
+Deserto,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Merg/Mask Filtered,0.09,18,1364.0,0.057,0.089,-0.071,18,F11_G3_f10_low_coherent_weak_radar_conditions
+Deserto,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,LakeSP,0.13,16,,0.113,0.137,-0.065,16,F11_G3_f10_low_coherent_weak_radar_conditions
+Convento,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC,0.16,92,22447.0,0.115,0.137,0.107,92,F11_G3_f10_low_coherent_weak_radar_conditions
+Convento,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Filtered,0.11,65,5824.0,0.097,0.089,0.044,65,F11_G3_f10_low_coherent_weak_radar_conditions
+Convento,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXCVEC,0.09,41,7497.0,0.078,0.078,0.049,41,F11_G3_f10_low_coherent_weak_radar_conditions
+Convento,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Merg/Mask,0.08,42,6379.0,0.058,0.075,0.049,42,F11_G3_f10_low_coherent_weak_radar_conditions
+Convento,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Merg/Mask Filtered,0.07,41,5168.0,0.059,0.07,0.036,41,F11_G3_f10_low_coherent_weak_radar_conditions
+Convento,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,LakeSP,1.7,38,,1.702,0.079,0.284,38,F11_G3_f10_low_coherent_weak_radar_conditions
+Violete,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC,0.21,92,41797.0,0.1,0.243,0.182,92,F11_G3_f10_low_coherent_weak_radar_conditions
+Violete,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Filtered,0.14,92,8702.0,0.13,0.101,0.056,92,F11_G3_f10_low_coherent_weak_radar_conditions
+Violete,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXCVEC,0.16,92,52757.0,0.105,0.159,0.127,92,F11_G3_f10_low_coherent_weak_radar_conditions
+Violete,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Merg/Mask,0.15,92,33491.0,0.1,0.167,0.111,92,F11_G3_f10_low_coherent_weak_radar_conditions
+Violete,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Merg/Mask Filtered,0.13,91,8764.0,0.125,0.107,0.031,91,F11_G3_f10_low_coherent_weak_radar_conditions
+Violete,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,LakeSP,0.18,81,,0.14,0.166,0.115,81,F11_G3_f10_low_coherent_weak_radar_conditions
+Governo,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC,0.14,92,54217.0,0.112,0.1,0.092,92,F11_G3_f10_low_coherent_weak_radar_conditions
+Governo,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Filtered,0.14,86,21131.0,0.125,0.064,0.056,86,F11_G3_f10_low_coherent_weak_radar_conditions
+Governo,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXCVEC,0.21,90,49877.0,0.161,0.16,0.13,90,F11_G3_f10_low_coherent_weak_radar_conditions
+Governo,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Merg/Mask,0.17,88,29515.0,0.161,0.098,0.047,88,F11_G3_f10_low_coherent_weak_radar_conditions
+Governo,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Merg/Mask Filtered,0.14,82,20846.0,0.137,0.068,0.028,82,F11_G3_f10_low_coherent_weak_radar_conditions
+Governo,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,LakeSP,0.19,80,,0.159,0.138,0.103,80,F11_G3_f10_low_coherent_weak_radar_conditions
+Marcelo,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC,0.17,92,134111.0,0.147,0.141,0.079,92,F11_G3_f10_low_coherent_weak_radar_conditions
+Marcelo,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Filtered,0.19,53,6891.0,0.193,0.12,0.036,53,F11_G3_f10_low_coherent_weak_radar_conditions
+Marcelo,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXCVEC,0.13,55,47272.0,0.125,0.114,0.04,55,F11_G3_f10_low_coherent_weak_radar_conditions
+Marcelo,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Merg/Mask,0.11,56,47713.0,0.088,0.096,0.069,56,F11_G3_f10_low_coherent_weak_radar_conditions
+Marcelo,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Merg/Mask Filtered,0.2,53,6880.0,0.196,0.12,0.037,53,F11_G3_f10_low_coherent_weak_radar_conditions
+Marcelo,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,LakeSP,0.19,47,,0.19,0.101,0.031,47,F11_G3_f10_low_coherent_weak_radar_conditions
+Carrapateira,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC,0.09,92,43108.0,0.038,0.092,0.084,92,F11_G3_f10_low_coherent_weak_radar_conditions
+Carrapateira,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Filtered,0.1,91,13137.0,0.061,0.095,0.083,91,F11_G3_f10_low_coherent_weak_radar_conditions
+Carrapateira,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXCVEC,0.1,92,33574.0,0.06,0.09,0.076,92,F11_G3_f10_low_coherent_weak_radar_conditions
+Carrapateira,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Merg/Mask,0.09,92,27094.0,0.039,0.086,0.076,92,F11_G3_f10_low_coherent_weak_radar_conditions
+Carrapateira,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Merg/Mask Filtered,0.1,91,12960.0,0.062,0.095,0.082,91,F11_G3_f10_low_coherent_weak_radar_conditions
+Carrapateira,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,LakeSP,0.1,81,,0.069,0.087,0.07,81,F11_G3_f10_low_coherent_weak_radar_conditions
+Varzea,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC,0.05,92,186970.0,0.033,0.045,0.031,92,F11_G3_f10_low_coherent_weak_radar_conditions
+Varzea,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Filtered,0.05,92,94778.0,0.033,0.044,0.033,92,F11_G3_f10_low_coherent_weak_radar_conditions
+Varzea,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXCVEC,0.04,92,170510.0,0.034,0.045,0.027,92,F11_G3_f10_low_coherent_weak_radar_conditions
+Varzea,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Merg/Mask,0.04,92,153346.0,0.033,0.043,0.03,92,F11_G3_f10_low_coherent_weak_radar_conditions
+Varzea,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Merg/Mask Filtered,0.05,92,94462.0,0.034,0.044,0.033,92,F11_G3_f10_low_coherent_weak_radar_conditions
+Varzea,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,LakeSP,0.07,80,,0.064,0.044,0.019,80,F11_G3_f10_low_coherent_weak_radar_conditions
+Palmares,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC,0.17,91,787197.0,0.063,0.179,0.154,91,F11_G3_f10_low_coherent_weak_radar_conditions
+Palmares,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Filtered,0.09,91,32683.0,0.076,0.072,0.041,91,F11_G3_f10_low_coherent_weak_radar_conditions
+Palmares,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXCVEC,0.11,91,259107.0,0.059,0.117,0.098,91,F11_G3_f10_low_coherent_weak_radar_conditions
+Palmares,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Merg/Mask,0.11,91,296034.0,0.054,0.113,0.092,91,F11_G3_f10_low_coherent_weak_radar_conditions
+Palmares,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,PIXC Merg/Mask Filtered,0.09,91,32598.0,0.076,0.072,0.042,91,F11_G3_f10_low_coherent_weak_radar_conditions
+Palmares,SWOT_verD_F11_G3_f10_low_coherent_weak_radar_conditions,LakeSP,0.13,80,,0.099,0.114,0.081,80,F11_G3_f10_low_coherent_weak_radar_conditions
+Deserto,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC,0.57,92,13621.0,0.437,0.617,0.372,92,F12_G4_water_near_water_interfer_noise_25th
+Deserto,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Filtered,0.14,40,2530.0,0.142,0.121,-0.029,40,F12_G4_water_near_water_interfer_noise_25th
+Deserto,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXCVEC,0.11,21,2681.0,0.096,0.084,-0.05,21,F12_G4_water_near_water_interfer_noise_25th
+Deserto,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Merg/Mask,0.08,18,2395.0,0.047,0.074,-0.061,18,F12_G4_water_near_water_interfer_noise_25th
+Deserto,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Merg/Mask Filtered,0.08,18,2275.0,0.046,0.077,-0.061,18,F12_G4_water_near_water_interfer_noise_25th
+Deserto,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,LakeSP,0.13,16,,0.113,0.137,-0.065,16,F12_G4_water_near_water_interfer_noise_25th
+Convento,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC,0.16,92,22447.0,0.115,0.137,0.107,92,F12_G4_water_near_water_interfer_noise_25th
+Convento,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Filtered,0.14,91,5866.0,0.13,0.108,0.051,91,F12_G4_water_near_water_interfer_noise_25th
+Convento,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXCVEC,0.09,41,7497.0,0.078,0.078,0.049,41,F12_G4_water_near_water_interfer_noise_25th
+Convento,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Merg/Mask,0.08,42,6379.0,0.058,0.075,0.049,42,F12_G4_water_near_water_interfer_noise_25th
+Convento,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Merg/Mask Filtered,0.07,42,4950.0,0.06,0.073,0.035,42,F12_G4_water_near_water_interfer_noise_25th
+Convento,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,LakeSP,1.7,38,,1.702,0.079,0.284,38,F12_G4_water_near_water_interfer_noise_25th
+Violete,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC,0.21,92,41797.0,0.1,0.243,0.182,92,F12_G4_water_near_water_interfer_noise_25th
+Violete,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Filtered,0.13,92,11230.0,0.111,0.104,0.071,92,F12_G4_water_near_water_interfer_noise_25th
+Violete,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXCVEC,0.16,92,52757.0,0.105,0.159,0.127,92,F12_G4_water_near_water_interfer_noise_25th
+Violete,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Merg/Mask,0.15,92,33491.0,0.1,0.167,0.111,92,F12_G4_water_near_water_interfer_noise_25th
+Violete,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Merg/Mask Filtered,0.13,92,11306.0,0.112,0.11,0.07,92,F12_G4_water_near_water_interfer_noise_25th
+Violete,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,LakeSP,0.18,81,,0.14,0.166,0.115,81,F12_G4_water_near_water_interfer_noise_25th
+Governo,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC,0.14,92,54217.0,0.112,0.1,0.092,92,F12_G4_water_near_water_interfer_noise_25th
+Governo,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Filtered,0.08,85,25081.0,0.067,0.059,0.042,85,F12_G4_water_near_water_interfer_noise_25th
+Governo,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXCVEC,0.21,90,49877.0,0.161,0.16,0.13,90,F12_G4_water_near_water_interfer_noise_25th
+Governo,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Merg/Mask,0.17,88,29515.0,0.161,0.098,0.047,88,F12_G4_water_near_water_interfer_noise_25th
+Governo,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Merg/Mask Filtered,0.1,80,24302.0,0.094,0.063,0.03,80,F12_G4_water_near_water_interfer_noise_25th
+Governo,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,LakeSP,0.19,80,,0.159,0.138,0.103,80,F12_G4_water_near_water_interfer_noise_25th
+Marcelo,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC,0.17,92,134111.0,0.147,0.141,0.079,92,F12_G4_water_near_water_interfer_noise_25th
+Marcelo,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Filtered,0.14,56,36712.0,0.1,0.102,0.097,56,F12_G4_water_near_water_interfer_noise_25th
+Marcelo,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXCVEC,0.13,55,47272.0,0.125,0.114,0.04,55,F12_G4_water_near_water_interfer_noise_25th
+Marcelo,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Merg/Mask,0.11,56,47713.0,0.088,0.096,0.069,56,F12_G4_water_near_water_interfer_noise_25th
+Marcelo,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Merg/Mask Filtered,0.11,53,36168.0,0.074,0.093,0.081,53,F12_G4_water_near_water_interfer_noise_25th
+Marcelo,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,LakeSP,0.19,47,,0.19,0.101,0.031,47,F12_G4_water_near_water_interfer_noise_25th
+Carrapateira,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC,0.09,92,43108.0,0.038,0.092,0.084,92,F12_G4_water_near_water_interfer_noise_25th
+Carrapateira,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Filtered,0.08,92,14568.0,0.039,0.089,0.075,92,F12_G4_water_near_water_interfer_noise_25th
+Carrapateira,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXCVEC,0.1,92,33574.0,0.06,0.09,0.076,92,F12_G4_water_near_water_interfer_noise_25th
+Carrapateira,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Merg/Mask,0.09,92,27094.0,0.039,0.086,0.076,92,F12_G4_water_near_water_interfer_noise_25th
+Carrapateira,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Merg/Mask Filtered,0.08,92,14192.0,0.042,0.089,0.073,92,F12_G4_water_near_water_interfer_noise_25th
+Carrapateira,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,LakeSP,0.1,81,,0.069,0.087,0.07,81,F12_G4_water_near_water_interfer_noise_25th
+Varzea,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC,0.05,92,186970.0,0.033,0.045,0.031,92,F12_G4_water_near_water_interfer_noise_25th
+Varzea,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Filtered,0.05,92,87070.0,0.033,0.044,0.033,92,F12_G4_water_near_water_interfer_noise_25th
+Varzea,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXCVEC,0.04,92,170510.0,0.034,0.045,0.027,92,F12_G4_water_near_water_interfer_noise_25th
+Varzea,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Merg/Mask,0.04,92,153346.0,0.033,0.043,0.03,92,F12_G4_water_near_water_interfer_noise_25th
+Varzea,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Merg/Mask Filtered,0.05,92,86753.0,0.033,0.044,0.032,92,F12_G4_water_near_water_interfer_noise_25th
+Varzea,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,LakeSP,0.07,80,,0.064,0.044,0.019,80,F12_G4_water_near_water_interfer_noise_25th
+Palmares,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC,0.17,91,787197.0,0.063,0.179,0.154,91,F12_G4_water_near_water_interfer_noise_25th
+Palmares,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Filtered,0.08,91,134999.0,0.048,0.075,0.062,91,F12_G4_water_near_water_interfer_noise_25th
+Palmares,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXCVEC,0.11,91,259107.0,0.059,0.117,0.098,91,F12_G4_water_near_water_interfer_noise_25th
+Palmares,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Merg/Mask,0.11,91,296034.0,0.054,0.113,0.092,91,F12_G4_water_near_water_interfer_noise_25th
+Palmares,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,PIXC Merg/Mask Filtered,0.08,91,128674.0,0.048,0.076,0.063,91,F12_G4_water_near_water_interfer_noise_25th
+Palmares,SWOT_verD_F12_G4_water_near_water_interfer_noise_25th,LakeSP,0.13,80,,0.099,0.114,0.081,80,F12_G4_water_near_water_interfer_noise_25th
+Deserto,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC,0.57,92,13621.0,0.437,0.617,0.372,92,F13_G4_water_interfer_noise_25th
+Deserto,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Filtered,0.17,26,705.0,0.153,0.159,-0.089,26,F13_G4_water_interfer_noise_25th
+Deserto,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXCVEC,0.11,21,2681.0,0.096,0.084,-0.05,21,F13_G4_water_interfer_noise_25th
+Deserto,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Merg/Mask,0.08,18,2395.0,0.047,0.074,-0.061,18,F13_G4_water_interfer_noise_25th
+Deserto,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Merg/Mask Filtered,0.12,19,686.0,0.11,0.093,-0.049,19,F13_G4_water_interfer_noise_25th
+Deserto,SWOT_verD_F13_G4_water_interfer_noise_25th,LakeSP,0.13,16,,0.113,0.137,-0.065,16,F13_G4_water_interfer_noise_25th
+Convento,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC,0.16,92,22447.0,0.115,0.137,0.107,92,F13_G4_water_interfer_noise_25th
+Convento,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Filtered,0.12,50,2431.0,0.116,0.083,0.021,50,F13_G4_water_interfer_noise_25th
+Convento,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXCVEC,0.09,41,7497.0,0.078,0.078,0.049,41,F13_G4_water_interfer_noise_25th
+Convento,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Merg/Mask,0.08,42,6379.0,0.058,0.075,0.049,42,F13_G4_water_interfer_noise_25th
+Convento,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Merg/Mask Filtered,0.07,37,2393.0,0.06,0.054,0.03,37,F13_G4_water_interfer_noise_25th
+Convento,SWOT_verD_F13_G4_water_interfer_noise_25th,LakeSP,1.7,38,,1.702,0.079,0.284,38,F13_G4_water_interfer_noise_25th
+Violete,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC,0.21,92,41797.0,0.1,0.243,0.182,92,F13_G4_water_interfer_noise_25th
+Violete,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Filtered,0.14,92,9344.0,0.12,0.119,0.075,92,F13_G4_water_interfer_noise_25th
+Violete,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXCVEC,0.16,92,52757.0,0.105,0.159,0.127,92,F13_G4_water_interfer_noise_25th
+Violete,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Merg/Mask,0.15,92,33491.0,0.1,0.167,0.111,92,F13_G4_water_interfer_noise_25th
+Violete,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Merg/Mask Filtered,0.14,92,9422.0,0.121,0.12,0.072,92,F13_G4_water_interfer_noise_25th
+Violete,SWOT_verD_F13_G4_water_interfer_noise_25th,LakeSP,0.18,81,,0.14,0.166,0.115,81,F13_G4_water_interfer_noise_25th
+Governo,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC,0.14,92,54217.0,0.112,0.1,0.092,92,F13_G4_water_interfer_noise_25th
+Governo,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Filtered,0.09,81,16435.0,0.086,0.062,0.03,81,F13_G4_water_interfer_noise_25th
+Governo,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXCVEC,0.21,90,49877.0,0.161,0.16,0.13,90,F13_G4_water_interfer_noise_25th
+Governo,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Merg/Mask,0.17,88,29515.0,0.161,0.098,0.047,88,F13_G4_water_interfer_noise_25th
+Governo,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Merg/Mask Filtered,0.08,76,16339.0,0.078,0.059,0.033,76,F13_G4_water_interfer_noise_25th
+Governo,SWOT_verD_F13_G4_water_interfer_noise_25th,LakeSP,0.19,80,,0.159,0.138,0.103,80,F13_G4_water_interfer_noise_25th
+Marcelo,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC,0.17,92,134111.0,0.147,0.141,0.079,92,F13_G4_water_interfer_noise_25th
+Marcelo,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Filtered,0.11,52,26326.0,0.096,0.108,0.056,52,F13_G4_water_interfer_noise_25th
+Marcelo,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXCVEC,0.13,55,47272.0,0.125,0.114,0.04,55,F13_G4_water_interfer_noise_25th
+Marcelo,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Merg/Mask,0.11,56,47713.0,0.088,0.096,0.069,56,F13_G4_water_interfer_noise_25th
+Marcelo,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Merg/Mask Filtered,0.11,52,26319.0,0.096,0.107,0.056,52,F13_G4_water_interfer_noise_25th
+Marcelo,SWOT_verD_F13_G4_water_interfer_noise_25th,LakeSP,0.19,47,,0.19,0.101,0.031,47,F13_G4_water_interfer_noise_25th
+Carrapateira,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC,0.09,92,43108.0,0.038,0.092,0.084,92,F13_G4_water_interfer_noise_25th
+Carrapateira,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Filtered,0.11,90,10912.0,0.076,0.091,0.08,90,F13_G4_water_interfer_noise_25th
+Carrapateira,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXCVEC,0.1,92,33574.0,0.06,0.09,0.076,92,F13_G4_water_interfer_noise_25th
+Carrapateira,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Merg/Mask,0.09,92,27094.0,0.039,0.086,0.076,92,F13_G4_water_interfer_noise_25th
+Carrapateira,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Merg/Mask Filtered,0.11,90,10878.0,0.078,0.09,0.08,90,F13_G4_water_interfer_noise_25th
+Carrapateira,SWOT_verD_F13_G4_water_interfer_noise_25th,LakeSP,0.1,81,,0.069,0.087,0.07,81,F13_G4_water_interfer_noise_25th
+Varzea,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC,0.05,92,186970.0,0.033,0.045,0.031,92,F13_G4_water_interfer_noise_25th
+Varzea,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Filtered,0.04,92,74038.0,0.034,0.043,0.029,92,F13_G4_water_interfer_noise_25th
+Varzea,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXCVEC,0.04,92,170510.0,0.034,0.045,0.027,92,F13_G4_water_interfer_noise_25th
+Varzea,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Merg/Mask,0.04,92,153346.0,0.033,0.043,0.03,92,F13_G4_water_interfer_noise_25th
+Varzea,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Merg/Mask Filtered,0.04,92,74033.0,0.034,0.043,0.029,92,F13_G4_water_interfer_noise_25th
+Varzea,SWOT_verD_F13_G4_water_interfer_noise_25th,LakeSP,0.07,80,,0.064,0.044,0.019,80,F13_G4_water_interfer_noise_25th
+Palmares,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC,0.17,91,787197.0,0.063,0.179,0.154,91,F13_G4_water_interfer_noise_25th
+Palmares,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Filtered,0.08,91,80110.0,0.051,0.079,0.064,91,F13_G4_water_interfer_noise_25th
+Palmares,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXCVEC,0.11,91,259107.0,0.059,0.117,0.098,91,F13_G4_water_interfer_noise_25th
+Palmares,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Merg/Mask,0.11,91,296034.0,0.054,0.113,0.092,91,F13_G4_water_interfer_noise_25th
+Palmares,SWOT_verD_F13_G4_water_interfer_noise_25th,PIXC Merg/Mask Filtered,0.08,91,80025.0,0.051,0.079,0.064,91,F13_G4_water_interfer_noise_25th
+Palmares,SWOT_verD_F13_G4_water_interfer_noise_25th,LakeSP,0.13,80,,0.099,0.114,0.081,80,F13_G4_water_interfer_noise_25th
+Deserto,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC,0.57,92,13621.0,0.437,0.617,0.372,92,F14_G4_water_near_water_interfer_noise_50th
+Deserto,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Filtered,0.2,48,2734.0,0.192,0.165,-0.065,48,F14_G4_water_near_water_interfer_noise_50th
+Deserto,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXCVEC,0.11,21,2681.0,0.096,0.084,-0.05,21,F14_G4_water_near_water_interfer_noise_50th
+Deserto,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Merg/Mask,0.08,18,2395.0,0.047,0.074,-0.061,18,F14_G4_water_near_water_interfer_noise_50th
+Deserto,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Merg/Mask Filtered,0.07,18,2360.0,0.046,0.073,-0.06,18,F14_G4_water_near_water_interfer_noise_50th
+Deserto,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,LakeSP,0.13,16,,0.113,0.137,-0.065,16,F14_G4_water_near_water_interfer_noise_50th
+Convento,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC,0.16,92,22447.0,0.115,0.137,0.107,92,F14_G4_water_near_water_interfer_noise_50th
+Convento,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Filtered,0.13,92,7992.0,0.117,0.117,0.063,92,F14_G4_water_near_water_interfer_noise_50th
+Convento,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXCVEC,0.09,41,7497.0,0.078,0.078,0.049,41,F14_G4_water_near_water_interfer_noise_50th
+Convento,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Merg/Mask,0.08,42,6379.0,0.058,0.075,0.049,42,F14_G4_water_near_water_interfer_noise_50th
+Convento,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Merg/Mask Filtered,0.07,42,5753.0,0.06,0.07,0.043,42,F14_G4_water_near_water_interfer_noise_50th
+Convento,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,LakeSP,1.7,38,,1.702,0.079,0.284,38,F14_G4_water_near_water_interfer_noise_50th
+Violete,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC,0.21,92,41797.0,0.1,0.243,0.182,92,F14_G4_water_near_water_interfer_noise_50th
+Violete,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Filtered,0.13,92,23250.0,0.099,0.14,0.091,92,F14_G4_water_near_water_interfer_noise_50th
+Violete,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXCVEC,0.16,92,52757.0,0.105,0.159,0.127,92,F14_G4_water_near_water_interfer_noise_50th
+Violete,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Merg/Mask,0.15,92,33491.0,0.1,0.167,0.111,92,F14_G4_water_near_water_interfer_noise_50th
+Violete,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Merg/Mask Filtered,0.14,92,23418.0,0.101,0.142,0.091,92,F14_G4_water_near_water_interfer_noise_50th
+Violete,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,LakeSP,0.18,81,,0.14,0.166,0.115,81,F14_G4_water_near_water_interfer_noise_50th
+Governo,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC,0.14,92,54217.0,0.112,0.1,0.092,92,F14_G4_water_near_water_interfer_noise_50th
+Governo,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Filtered,0.11,92,27795.0,0.095,0.068,0.058,92,F14_G4_water_near_water_interfer_noise_50th
+Governo,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXCVEC,0.21,90,49877.0,0.161,0.16,0.13,90,F14_G4_water_near_water_interfer_noise_50th
+Governo,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Merg/Mask,0.17,88,29515.0,0.161,0.098,0.047,88,F14_G4_water_near_water_interfer_noise_50th
+Governo,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Merg/Mask Filtered,0.15,86,26383.0,0.149,0.072,0.03,86,F14_G4_water_near_water_interfer_noise_50th
+Governo,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,LakeSP,0.19,80,,0.159,0.138,0.103,80,F14_G4_water_near_water_interfer_noise_50th
+Marcelo,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC,0.17,92,134111.0,0.147,0.141,0.079,92,F14_G4_water_near_water_interfer_noise_50th
+Marcelo,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Filtered,0.21,68,43872.0,0.196,0.125,0.081,68,F14_G4_water_near_water_interfer_noise_50th
+Marcelo,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXCVEC,0.13,55,47272.0,0.125,0.114,0.04,55,F14_G4_water_near_water_interfer_noise_50th
+Marcelo,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Merg/Mask,0.11,56,47713.0,0.088,0.096,0.069,56,F14_G4_water_near_water_interfer_noise_50th
+Marcelo,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Merg/Mask Filtered,0.15,56,42955.0,0.143,0.095,0.057,56,F14_G4_water_near_water_interfer_noise_50th
+Marcelo,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,LakeSP,0.19,47,,0.19,0.101,0.031,47,F14_G4_water_near_water_interfer_noise_50th
+Carrapateira,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC,0.09,92,43108.0,0.038,0.092,0.084,92,F14_G4_water_near_water_interfer_noise_50th
+Carrapateira,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Filtered,0.08,92,19411.0,0.036,0.089,0.077,92,F14_G4_water_near_water_interfer_noise_50th
+Carrapateira,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXCVEC,0.1,92,33574.0,0.06,0.09,0.076,92,F14_G4_water_near_water_interfer_noise_50th
+Carrapateira,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Merg/Mask,0.09,92,27094.0,0.039,0.086,0.076,92,F14_G4_water_near_water_interfer_noise_50th
+Carrapateira,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Merg/Mask Filtered,0.08,92,18526.0,0.04,0.087,0.075,92,F14_G4_water_near_water_interfer_noise_50th
+Carrapateira,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,LakeSP,0.1,81,,0.069,0.087,0.07,81,F14_G4_water_near_water_interfer_noise_50th
+Varzea,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC,0.05,92,186970.0,0.033,0.045,0.031,92,F14_G4_water_near_water_interfer_noise_50th
+Varzea,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Filtered,0.05,92,99795.0,0.033,0.045,0.034,92,F14_G4_water_near_water_interfer_noise_50th
+Varzea,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXCVEC,0.04,92,170510.0,0.034,0.045,0.027,92,F14_G4_water_near_water_interfer_noise_50th
+Varzea,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Merg/Mask,0.04,92,153346.0,0.033,0.043,0.03,92,F14_G4_water_near_water_interfer_noise_50th
+Varzea,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Merg/Mask Filtered,0.05,92,99176.0,0.033,0.044,0.033,92,F14_G4_water_near_water_interfer_noise_50th
+Varzea,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,LakeSP,0.07,80,,0.064,0.044,0.019,80,F14_G4_water_near_water_interfer_noise_50th
+Palmares,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC,0.17,91,787197.0,0.063,0.179,0.154,91,F14_G4_water_near_water_interfer_noise_50th
+Palmares,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Filtered,0.09,91,261480.0,0.051,0.092,0.079,91,F14_G4_water_near_water_interfer_noise_50th
+Palmares,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXCVEC,0.11,91,259107.0,0.059,0.117,0.098,91,F14_G4_water_near_water_interfer_noise_50th
+Palmares,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Merg/Mask,0.11,91,296034.0,0.054,0.113,0.092,91,F14_G4_water_near_water_interfer_noise_50th
+Palmares,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,PIXC Merg/Mask Filtered,0.09,91,242834.0,0.051,0.098,0.079,91,F14_G4_water_near_water_interfer_noise_50th
+Palmares,SWOT_verD_F14_G4_water_near_water_interfer_noise_50th,LakeSP,0.13,80,,0.099,0.114,0.081,80,F14_G4_water_near_water_interfer_noise_50th
+Deserto,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC,0.57,92,13621.0,0.437,0.617,0.372,92,F15_G4_water_interfer_noise_50th
+Deserto,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Filtered,0.18,29,728.0,0.168,0.163,-0.079,29,F15_G4_water_interfer_noise_50th
+Deserto,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXCVEC,0.11,21,2681.0,0.096,0.084,-0.05,21,F15_G4_water_interfer_noise_50th
+Deserto,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Merg/Mask,0.08,18,2395.0,0.047,0.074,-0.061,18,F15_G4_water_interfer_noise_50th
+Deserto,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Merg/Mask Filtered,0.1,18,699.0,0.078,0.08,-0.069,18,F15_G4_water_interfer_noise_50th
+Deserto,SWOT_verD_F15_G4_water_interfer_noise_50th,LakeSP,0.13,16,,0.113,0.137,-0.065,16,F15_G4_water_interfer_noise_50th
+Convento,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC,0.16,92,22447.0,0.115,0.137,0.107,92,F15_G4_water_interfer_noise_50th
+Convento,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Filtered,0.16,56,2554.0,0.153,0.094,0.045,56,F15_G4_water_interfer_noise_50th
+Convento,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXCVEC,0.09,41,7497.0,0.078,0.078,0.049,41,F15_G4_water_interfer_noise_50th
+Convento,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Merg/Mask,0.08,42,6379.0,0.058,0.075,0.049,42,F15_G4_water_interfer_noise_50th
+Convento,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Merg/Mask Filtered,0.09,40,2472.0,0.076,0.079,0.046,40,F15_G4_water_interfer_noise_50th
+Convento,SWOT_verD_F15_G4_water_interfer_noise_50th,LakeSP,1.7,38,,1.702,0.079,0.284,38,F15_G4_water_interfer_noise_50th
+Violete,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC,0.21,92,41797.0,0.1,0.243,0.182,92,F15_G4_water_interfer_noise_50th
+Violete,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Filtered,0.14,92,18280.0,0.106,0.149,0.097,92,F15_G4_water_interfer_noise_50th
+Violete,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXCVEC,0.16,92,52757.0,0.105,0.159,0.127,92,F15_G4_water_interfer_noise_50th
+Violete,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Merg/Mask,0.15,92,33491.0,0.1,0.167,0.111,92,F15_G4_water_interfer_noise_50th
+Violete,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Merg/Mask Filtered,0.14,92,18572.0,0.108,0.138,0.092,92,F15_G4_water_interfer_noise_50th
+Violete,SWOT_verD_F15_G4_water_interfer_noise_50th,LakeSP,0.18,81,,0.14,0.166,0.115,81,F15_G4_water_interfer_noise_50th
+Governo,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC,0.14,92,54217.0,0.112,0.1,0.092,92,F15_G4_water_interfer_noise_50th
+Governo,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Filtered,0.09,82,17044.0,0.08,0.064,0.04,82,F15_G4_water_interfer_noise_50th
+Governo,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXCVEC,0.21,90,49877.0,0.161,0.16,0.13,90,F15_G4_water_interfer_noise_50th
+Governo,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Merg/Mask,0.17,88,29515.0,0.161,0.098,0.047,88,F15_G4_water_interfer_noise_50th
+Governo,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Merg/Mask Filtered,0.09,76,16920.0,0.077,0.062,0.048,76,F15_G4_water_interfer_noise_50th
+Governo,SWOT_verD_F15_G4_water_interfer_noise_50th,LakeSP,0.19,80,,0.159,0.138,0.103,80,F15_G4_water_interfer_noise_50th
+Marcelo,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC,0.17,92,134111.0,0.147,0.141,0.079,92,F15_G4_water_interfer_noise_50th
+Marcelo,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Filtered,0.15,55,29435.0,0.137,0.106,0.05,55,F15_G4_water_interfer_noise_50th
+Marcelo,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXCVEC,0.13,55,47272.0,0.125,0.114,0.04,55,F15_G4_water_interfer_noise_50th
+Marcelo,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Merg/Mask,0.11,56,47713.0,0.088,0.096,0.069,56,F15_G4_water_interfer_noise_50th
+Marcelo,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Merg/Mask Filtered,0.14,54,29380.0,0.132,0.104,0.044,54,F15_G4_water_interfer_noise_50th
+Marcelo,SWOT_verD_F15_G4_water_interfer_noise_50th,LakeSP,0.19,47,,0.19,0.101,0.031,47,F15_G4_water_interfer_noise_50th
+Carrapateira,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC,0.09,92,43108.0,0.038,0.092,0.084,92,F15_G4_water_interfer_noise_50th
+Carrapateira,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Filtered,0.1,92,12398.0,0.061,0.09,0.077,92,F15_G4_water_interfer_noise_50th
+Carrapateira,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXCVEC,0.1,92,33574.0,0.06,0.09,0.076,92,F15_G4_water_interfer_noise_50th
+Carrapateira,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Merg/Mask,0.09,92,27094.0,0.039,0.086,0.076,92,F15_G4_water_interfer_noise_50th
+Carrapateira,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Merg/Mask Filtered,0.1,92,12347.0,0.06,0.089,0.075,92,F15_G4_water_interfer_noise_50th
+Carrapateira,SWOT_verD_F15_G4_water_interfer_noise_50th,LakeSP,0.1,81,,0.069,0.087,0.07,81,F15_G4_water_interfer_noise_50th
+Varzea,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC,0.05,92,186970.0,0.033,0.045,0.031,92,F15_G4_water_interfer_noise_50th
+Varzea,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Filtered,0.04,92,80953.0,0.034,0.043,0.028,92,F15_G4_water_interfer_noise_50th
+Varzea,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXCVEC,0.04,92,170510.0,0.034,0.045,0.027,92,F15_G4_water_interfer_noise_50th
+Varzea,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Merg/Mask,0.04,92,153346.0,0.033,0.043,0.03,92,F15_G4_water_interfer_noise_50th
+Varzea,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Merg/Mask Filtered,0.04,92,80970.0,0.034,0.043,0.028,92,F15_G4_water_interfer_noise_50th
+Varzea,SWOT_verD_F15_G4_water_interfer_noise_50th,LakeSP,0.07,80,,0.064,0.044,0.019,80,F15_G4_water_interfer_noise_50th
+Palmares,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC,0.17,91,787197.0,0.063,0.179,0.154,91,F15_G4_water_interfer_noise_50th
+Palmares,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Filtered,0.09,91,137559.0,0.052,0.095,0.079,91,F15_G4_water_interfer_noise_50th
+Palmares,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXCVEC,0.11,91,259107.0,0.059,0.117,0.098,91,F15_G4_water_interfer_noise_50th
+Palmares,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Merg/Mask,0.11,91,296034.0,0.054,0.113,0.092,91,F15_G4_water_interfer_noise_50th
+Palmares,SWOT_verD_F15_G4_water_interfer_noise_50th,PIXC Merg/Mask Filtered,0.09,91,137174.0,0.052,0.096,0.079,91,F15_G4_water_interfer_noise_50th
+Palmares,SWOT_verD_F15_G4_water_interfer_noise_50th,LakeSP,0.13,80,,0.099,0.114,0.081,80,F15_G4_water_interfer_noise_50th
+Deserto,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC,0.57,92,13621.0,0.437,0.617,0.372,92,F16_G4_water_near_water_interfer_noise_75th
+Deserto,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Filtered,0.31,83,3069.0,0.31,0.239,0.034,83,F16_G4_water_near_water_interfer_noise_75th
+Deserto,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXCVEC,0.11,21,2681.0,0.096,0.084,-0.05,21,F16_G4_water_near_water_interfer_noise_75th
+Deserto,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Merg/Mask,0.08,18,2395.0,0.047,0.074,-0.061,18,F16_G4_water_near_water_interfer_noise_75th
+Deserto,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Merg/Mask Filtered,0.08,19,2393.0,0.046,0.081,-0.062,19,F16_G4_water_near_water_interfer_noise_75th
+Deserto,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,LakeSP,0.13,16,,0.113,0.137,-0.065,16,F16_G4_water_near_water_interfer_noise_75th
+Convento,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC,0.16,92,22447.0,0.115,0.137,0.107,92,F16_G4_water_near_water_interfer_noise_75th
+Convento,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Filtered,0.13,92,8960.0,0.106,0.12,0.071,92,F16_G4_water_near_water_interfer_noise_75th
+Convento,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXCVEC,0.09,41,7497.0,0.078,0.078,0.049,41,F16_G4_water_near_water_interfer_noise_75th
+Convento,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Merg/Mask,0.08,42,6379.0,0.058,0.075,0.049,42,F16_G4_water_near_water_interfer_noise_75th
+Convento,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Merg/Mask Filtered,0.07,42,6013.0,0.06,0.075,0.045,42,F16_G4_water_near_water_interfer_noise_75th
+Convento,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,LakeSP,1.7,38,,1.702,0.079,0.284,38,F16_G4_water_near_water_interfer_noise_75th
+Violete,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC,0.21,92,41797.0,0.1,0.243,0.182,92,F16_G4_water_near_water_interfer_noise_75th
+Violete,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Filtered,0.15,92,30307.0,0.101,0.168,0.116,92,F16_G4_water_near_water_interfer_noise_75th
+Violete,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXCVEC,0.16,92,52757.0,0.105,0.159,0.127,92,F16_G4_water_near_water_interfer_noise_75th
+Violete,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Merg/Mask,0.15,92,33491.0,0.1,0.167,0.111,92,F16_G4_water_near_water_interfer_noise_75th
+Violete,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Merg/Mask Filtered,0.16,92,30357.0,0.103,0.169,0.116,92,F16_G4_water_near_water_interfer_noise_75th
+Violete,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,LakeSP,0.18,81,,0.14,0.166,0.115,81,F16_G4_water_near_water_interfer_noise_75th
+Governo,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC,0.14,92,54217.0,0.112,0.1,0.092,92,F16_G4_water_near_water_interfer_noise_75th
+Governo,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Filtered,0.1,92,29599.0,0.077,0.069,0.059,92,F16_G4_water_near_water_interfer_noise_75th
+Governo,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXCVEC,0.21,90,49877.0,0.161,0.16,0.13,90,F16_G4_water_near_water_interfer_noise_75th
+Governo,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Merg/Mask,0.17,88,29515.0,0.161,0.098,0.047,88,F16_G4_water_near_water_interfer_noise_75th
+Governo,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Merg/Mask Filtered,0.16,88,27620.0,0.155,0.081,0.033,88,F16_G4_water_near_water_interfer_noise_75th
+Governo,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,LakeSP,0.19,80,,0.159,0.138,0.103,80,F16_G4_water_near_water_interfer_noise_75th
+Marcelo,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC,0.17,92,134111.0,0.147,0.141,0.079,92,F16_G4_water_near_water_interfer_noise_75th
+Marcelo,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Filtered,0.2,88,50190.0,0.189,0.145,0.075,88,F16_G4_water_near_water_interfer_noise_75th
+Marcelo,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXCVEC,0.13,55,47272.0,0.125,0.114,0.04,55,F16_G4_water_near_water_interfer_noise_75th
+Marcelo,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Merg/Mask,0.11,56,47713.0,0.088,0.096,0.069,56,F16_G4_water_near_water_interfer_noise_75th
+Marcelo,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Merg/Mask Filtered,0.12,56,47122.0,0.096,0.096,0.068,56,F16_G4_water_near_water_interfer_noise_75th
+Marcelo,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,LakeSP,0.19,47,,0.19,0.101,0.031,47,F16_G4_water_near_water_interfer_noise_75th
+Carrapateira,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC,0.09,92,43108.0,0.038,0.092,0.084,92,F16_G4_water_near_water_interfer_noise_75th
+Carrapateira,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Filtered,0.09,92,23411.0,0.035,0.087,0.078,92,F16_G4_water_near_water_interfer_noise_75th
+Carrapateira,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXCVEC,0.1,92,33574.0,0.06,0.09,0.076,92,F16_G4_water_near_water_interfer_noise_75th
+Carrapateira,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Merg/Mask,0.09,92,27094.0,0.039,0.086,0.076,92,F16_G4_water_near_water_interfer_noise_75th
+Carrapateira,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Merg/Mask Filtered,0.08,92,21970.0,0.037,0.087,0.075,92,F16_G4_water_near_water_interfer_noise_75th
+Carrapateira,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,LakeSP,0.1,81,,0.069,0.087,0.07,81,F16_G4_water_near_water_interfer_noise_75th
+Varzea,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC,0.05,92,186970.0,0.033,0.045,0.031,92,F16_G4_water_near_water_interfer_noise_75th
+Varzea,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Filtered,0.05,92,105950.0,0.032,0.044,0.033,92,F16_G4_water_near_water_interfer_noise_75th
+Varzea,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXCVEC,0.04,92,170510.0,0.034,0.045,0.027,92,F16_G4_water_near_water_interfer_noise_75th
+Varzea,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Merg/Mask,0.04,92,153346.0,0.033,0.043,0.03,92,F16_G4_water_near_water_interfer_noise_75th
+Varzea,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Merg/Mask Filtered,0.05,92,105263.0,0.032,0.045,0.033,92,F16_G4_water_near_water_interfer_noise_75th
+Varzea,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,LakeSP,0.07,80,,0.064,0.044,0.019,80,F16_G4_water_near_water_interfer_noise_75th
+Palmares,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC,0.17,91,787197.0,0.063,0.179,0.154,91,F16_G4_water_near_water_interfer_noise_75th
+Palmares,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Filtered,0.1,91,317724.0,0.053,0.105,0.089,91,F16_G4_water_near_water_interfer_noise_75th
+Palmares,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXCVEC,0.11,91,259107.0,0.059,0.117,0.098,91,F16_G4_water_near_water_interfer_noise_75th
+Palmares,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Merg/Mask,0.11,91,296034.0,0.054,0.113,0.092,91,F16_G4_water_near_water_interfer_noise_75th
+Palmares,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,PIXC Merg/Mask Filtered,0.1,91,290451.0,0.053,0.111,0.089,91,F16_G4_water_near_water_interfer_noise_75th
+Palmares,SWOT_verD_F16_G4_water_near_water_interfer_noise_75th,LakeSP,0.13,80,,0.099,0.114,0.081,80,F16_G4_water_near_water_interfer_noise_75th
+Deserto,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC,0.57,92,13621.0,0.437,0.617,0.372,92,F17_G4_water_near_water_geometry_error
+Deserto,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Filtered,0.08,21,2465.0,0.047,0.084,-0.06,21,F17_G4_water_near_water_geometry_error
+Deserto,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXCVEC,0.11,21,2681.0,0.096,0.084,-0.05,21,F17_G4_water_near_water_geometry_error
+Deserto,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Merg/Mask,0.08,18,2395.0,0.047,0.074,-0.061,18,F17_G4_water_near_water_geometry_error
+Deserto,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Merg/Mask Filtered,0.08,18,2394.0,0.047,0.074,-0.061,18,F17_G4_water_near_water_geometry_error
+Deserto,SWOT_verD_F17_G4_water_near_water_geometry_error,LakeSP,0.13,16,,0.113,0.137,-0.065,16,F17_G4_water_near_water_geometry_error
+Convento,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC,0.16,92,22447.0,0.115,0.137,0.107,92,F17_G4_water_near_water_geometry_error
+Convento,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Filtered,0.1,65,7203.0,0.086,0.091,0.048,65,F17_G4_water_near_water_geometry_error
+Convento,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXCVEC,0.09,41,7497.0,0.078,0.078,0.049,41,F17_G4_water_near_water_geometry_error
+Convento,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Merg/Mask,0.08,42,6379.0,0.058,0.075,0.049,42,F17_G4_water_near_water_geometry_error
+Convento,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Merg/Mask Filtered,0.07,41,5983.0,0.06,0.076,0.046,41,F17_G4_water_near_water_geometry_error
+Convento,SWOT_verD_F17_G4_water_near_water_geometry_error,LakeSP,1.7,38,,1.702,0.079,0.284,38,F17_G4_water_near_water_geometry_error
+Violete,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC,0.21,92,41797.0,0.1,0.243,0.182,92,F17_G4_water_near_water_geometry_error
+Violete,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Filtered,0.16,92,30897.0,0.103,0.171,0.119,92,F17_G4_water_near_water_geometry_error
+Violete,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXCVEC,0.16,92,52757.0,0.105,0.159,0.127,92,F17_G4_water_near_water_geometry_error
+Violete,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Merg/Mask,0.15,92,33491.0,0.1,0.167,0.111,92,F17_G4_water_near_water_geometry_error
+Violete,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Merg/Mask Filtered,0.16,92,30886.0,0.104,0.166,0.118,92,F17_G4_water_near_water_geometry_error
+Violete,SWOT_verD_F17_G4_water_near_water_geometry_error,LakeSP,0.18,81,,0.14,0.166,0.115,81,F17_G4_water_near_water_geometry_error
+Governo,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC,0.14,92,54217.0,0.112,0.1,0.092,92,F17_G4_water_near_water_geometry_error
+Governo,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Filtered,0.13,90,28462.0,0.106,0.069,0.067,90,F17_G4_water_near_water_geometry_error
+Governo,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXCVEC,0.21,90,49877.0,0.161,0.16,0.13,90,F17_G4_water_near_water_geometry_error
+Governo,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Merg/Mask,0.17,88,29515.0,0.161,0.098,0.047,88,F17_G4_water_near_water_geometry_error
+Governo,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Merg/Mask Filtered,0.16,88,27641.0,0.157,0.082,0.038,88,F17_G4_water_near_water_geometry_error
+Governo,SWOT_verD_F17_G4_water_near_water_geometry_error,LakeSP,0.19,80,,0.159,0.138,0.103,80,F17_G4_water_near_water_geometry_error
+Marcelo,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC,0.17,92,134111.0,0.147,0.141,0.079,92,F17_G4_water_near_water_geometry_error
+Marcelo,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Filtered,0.16,66,49085.0,0.142,0.127,0.077,66,F17_G4_water_near_water_geometry_error
+Marcelo,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXCVEC,0.13,55,47272.0,0.125,0.114,0.04,55,F17_G4_water_near_water_geometry_error
+Marcelo,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Merg/Mask,0.11,56,47713.0,0.088,0.096,0.069,56,F17_G4_water_near_water_geometry_error
+Marcelo,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Merg/Mask Filtered,0.11,56,47694.0,0.089,0.096,0.069,56,F17_G4_water_near_water_geometry_error
+Marcelo,SWOT_verD_F17_G4_water_near_water_geometry_error,LakeSP,0.19,47,,0.19,0.101,0.031,47,F17_G4_water_near_water_geometry_error
+Carrapateira,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC,0.09,92,43108.0,0.038,0.092,0.084,92,F17_G4_water_near_water_geometry_error
+Carrapateira,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Filtered,0.09,92,22198.0,0.036,0.092,0.08,92,F17_G4_water_near_water_geometry_error
+Carrapateira,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXCVEC,0.1,92,33574.0,0.06,0.09,0.076,92,F17_G4_water_near_water_geometry_error
+Carrapateira,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Merg/Mask,0.09,92,27094.0,0.039,0.086,0.076,92,F17_G4_water_near_water_geometry_error
+Carrapateira,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Merg/Mask Filtered,0.09,91,21555.0,0.036,0.088,0.078,91,F17_G4_water_near_water_geometry_error
+Carrapateira,SWOT_verD_F17_G4_water_near_water_geometry_error,LakeSP,0.1,81,,0.069,0.087,0.07,81,F17_G4_water_near_water_geometry_error
+Varzea,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC,0.05,92,186970.0,0.033,0.045,0.031,92,F17_G4_water_near_water_geometry_error
+Varzea,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Filtered,0.05,92,104632.0,0.032,0.044,0.033,92,F17_G4_water_near_water_geometry_error
+Varzea,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXCVEC,0.04,92,170510.0,0.034,0.045,0.027,92,F17_G4_water_near_water_geometry_error
+Varzea,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Merg/Mask,0.04,92,153346.0,0.033,0.043,0.03,92,F17_G4_water_near_water_geometry_error
+Varzea,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Merg/Mask Filtered,0.05,92,104078.0,0.033,0.045,0.032,92,F17_G4_water_near_water_geometry_error
+Varzea,SWOT_verD_F17_G4_water_near_water_geometry_error,LakeSP,0.07,80,,0.064,0.044,0.019,80,F17_G4_water_near_water_geometry_error
+Palmares,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC,0.17,91,787197.0,0.063,0.179,0.154,91,F17_G4_water_near_water_geometry_error
+Palmares,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Filtered,0.1,91,298163.0,0.053,0.109,0.09,91,F17_G4_water_near_water_geometry_error
+Palmares,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXCVEC,0.11,91,259107.0,0.059,0.117,0.098,91,F17_G4_water_near_water_geometry_error
+Palmares,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Merg/Mask,0.11,91,296034.0,0.054,0.113,0.092,91,F17_G4_water_near_water_geometry_error
+Palmares,SWOT_verD_F17_G4_water_near_water_geometry_error,PIXC Merg/Mask Filtered,0.1,91,293465.0,0.054,0.112,0.09,91,F17_G4_water_near_water_geometry_error
+Palmares,SWOT_verD_F17_G4_water_near_water_geometry_error,LakeSP,0.13,80,,0.099,0.114,0.081,80,F17_G4_water_near_water_geometry_error
+Deserto,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC,0.57,92,13621.0,0.437,0.617,0.372,92,F18_G4_f17_interfer_noise_50th
+Deserto,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Filtered,0.07,21,2420.0,0.044,0.08,-0.06,21,F18_G4_f17_interfer_noise_50th
+Deserto,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXCVEC,0.11,21,2681.0,0.096,0.084,-0.05,21,F18_G4_f17_interfer_noise_50th
+Deserto,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Merg/Mask,0.08,18,2395.0,0.047,0.074,-0.061,18,F18_G4_f17_interfer_noise_50th
+Deserto,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Merg/Mask Filtered,0.07,18,2360.0,0.046,0.073,-0.06,18,F18_G4_f17_interfer_noise_50th
+Deserto,SWOT_verD_F18_G4_f17_interfer_noise_50th,LakeSP,0.13,16,,0.113,0.137,-0.065,16,F18_G4_f17_interfer_noise_50th
+Convento,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC,0.16,92,22447.0,0.115,0.137,0.107,92,F18_G4_f17_interfer_noise_50th
+Convento,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Filtered,0.1,65,6702.0,0.092,0.095,0.045,65,F18_G4_f17_interfer_noise_50th
+Convento,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXCVEC,0.09,41,7497.0,0.078,0.078,0.049,41,F18_G4_f17_interfer_noise_50th
+Convento,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Merg/Mask,0.08,42,6379.0,0.058,0.075,0.049,42,F18_G4_f17_interfer_noise_50th
+Convento,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Merg/Mask Filtered,0.07,41,5704.0,0.061,0.071,0.043,41,F18_G4_f17_interfer_noise_50th
+Convento,SWOT_verD_F18_G4_f17_interfer_noise_50th,LakeSP,1.7,38,,1.702,0.079,0.284,38,F18_G4_f17_interfer_noise_50th
+Violete,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC,0.21,92,41797.0,0.1,0.243,0.182,92,F18_G4_f17_interfer_noise_50th
+Violete,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Filtered,0.13,92,23235.0,0.099,0.14,0.091,92,F18_G4_f17_interfer_noise_50th
+Violete,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXCVEC,0.16,92,52757.0,0.105,0.159,0.127,92,F18_G4_f17_interfer_noise_50th
+Violete,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Merg/Mask,0.15,92,33491.0,0.1,0.167,0.111,92,F18_G4_f17_interfer_noise_50th
+Violete,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Merg/Mask Filtered,0.14,92,23398.0,0.101,0.143,0.091,92,F18_G4_f17_interfer_noise_50th
+Violete,SWOT_verD_F18_G4_f17_interfer_noise_50th,LakeSP,0.18,81,,0.14,0.166,0.115,81,F18_G4_f17_interfer_noise_50th
+Governo,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC,0.14,92,54217.0,0.112,0.1,0.092,92,F18_G4_f17_interfer_noise_50th
+Governo,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Filtered,0.13,90,27068.0,0.108,0.071,0.075,90,F18_G4_f17_interfer_noise_50th
+Governo,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXCVEC,0.21,90,49877.0,0.161,0.16,0.13,90,F18_G4_f17_interfer_noise_50th
+Governo,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Merg/Mask,0.17,88,29515.0,0.161,0.098,0.047,88,F18_G4_f17_interfer_noise_50th
+Governo,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Merg/Mask Filtered,0.15,86,26291.0,0.152,0.075,0.031,86,F18_G4_f17_interfer_noise_50th
+Governo,SWOT_verD_F18_G4_f17_interfer_noise_50th,LakeSP,0.19,80,,0.159,0.138,0.103,80,F18_G4_f17_interfer_noise_50th
+Marcelo,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC,0.17,92,134111.0,0.147,0.141,0.079,92,F18_G4_f17_interfer_noise_50th
+Marcelo,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Filtered,0.17,61,43448.0,0.151,0.11,0.072,61,F18_G4_f17_interfer_noise_50th
+Marcelo,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXCVEC,0.13,55,47272.0,0.125,0.114,0.04,55,F18_G4_f17_interfer_noise_50th
+Marcelo,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Merg/Mask,0.11,56,47713.0,0.088,0.096,0.069,56,F18_G4_f17_interfer_noise_50th
+Marcelo,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Merg/Mask Filtered,0.15,56,42955.0,0.143,0.095,0.057,56,F18_G4_f17_interfer_noise_50th
+Marcelo,SWOT_verD_F18_G4_f17_interfer_noise_50th,LakeSP,0.19,47,,0.19,0.101,0.031,47,F18_G4_f17_interfer_noise_50th
+Carrapateira,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC,0.09,92,43108.0,0.038,0.092,0.084,92,F18_G4_f17_interfer_noise_50th
+Carrapateira,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Filtered,0.09,91,18516.0,0.038,0.09,0.079,91,F18_G4_f17_interfer_noise_50th
+Carrapateira,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXCVEC,0.1,92,33574.0,0.06,0.09,0.076,92,F18_G4_f17_interfer_noise_50th
+Carrapateira,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Merg/Mask,0.09,92,27094.0,0.039,0.086,0.076,92,F18_G4_f17_interfer_noise_50th
+Carrapateira,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Merg/Mask Filtered,0.09,91,18050.0,0.04,0.089,0.078,91,F18_G4_f17_interfer_noise_50th
+Carrapateira,SWOT_verD_F18_G4_f17_interfer_noise_50th,LakeSP,0.1,81,,0.069,0.087,0.07,81,F18_G4_f17_interfer_noise_50th
+Varzea,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC,0.05,92,186970.0,0.033,0.045,0.031,92,F18_G4_f17_interfer_noise_50th
+Varzea,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Filtered,0.05,92,98606.0,0.033,0.045,0.034,92,F18_G4_f17_interfer_noise_50th
+Varzea,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXCVEC,0.04,92,170510.0,0.034,0.045,0.027,92,F18_G4_f17_interfer_noise_50th
+Varzea,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Merg/Mask,0.04,92,153346.0,0.033,0.043,0.03,92,F18_G4_f17_interfer_noise_50th
+Varzea,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Merg/Mask Filtered,0.05,92,98091.0,0.033,0.045,0.033,92,F18_G4_f17_interfer_noise_50th
+Varzea,SWOT_verD_F18_G4_f17_interfer_noise_50th,LakeSP,0.07,80,,0.064,0.044,0.019,80,F18_G4_f17_interfer_noise_50th
+Palmares,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC,0.17,91,787197.0,0.063,0.179,0.154,91,F18_G4_f17_interfer_noise_50th
+Palmares,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Filtered,0.09,91,246399.0,0.051,0.096,0.079,91,F18_G4_f17_interfer_noise_50th
+Palmares,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXCVEC,0.11,91,259107.0,0.059,0.117,0.098,91,F18_G4_f17_interfer_noise_50th
+Palmares,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Merg/Mask,0.11,91,296034.0,0.054,0.113,0.092,91,F18_G4_f17_interfer_noise_50th
+Palmares,SWOT_verD_F18_G4_f17_interfer_noise_50th,PIXC Merg/Mask Filtered,0.09,91,242800.0,0.051,0.098,0.079,91,F18_G4_f17_interfer_noise_50th
+Palmares,SWOT_verD_F18_G4_f17_interfer_noise_50th,LakeSP,0.13,80,,0.099,0.114,0.081,80,F18_G4_f17_interfer_noise_50th

@@ -1,0 +1,12 @@
+Model,Feature,RF_thr_median,RF_thr_p25,RF_thr_p75,N_splits
+RF_CATEGORICAL_ONLY,ancillary_surface_classification_flag_2,0.5,0.5,0.5,206
+RF_CATEGORICAL_ONLY,bright_land_flag_1,0.5,0.5,0.5,204
+RF_CATEGORICAL_ONLY,bright_land_flag_0,0.5,0.5,0.5,191
+RF_CATEGORICAL_ONLY,ancillary_surface_classification_flag_1,0.5,0.5,0.5,180
+RF_CATEGORICAL_ONLY,classification_6,0.5,0.5,0.5,153
+RF_CATEGORICAL_ONLY,classification_2,0.5,0.5,0.5,152
+RF_CATEGORICAL_ONLY,classification_1,0.5,0.5,0.5,151
+RF_CATEGORICAL_ONLY,classification_3,0.5,0.5,0.5,139
+RF_CATEGORICAL_ONLY,classification_5,0.5,0.5,0.5,132
+RF_CATEGORICAL_ONLY,classification_7,0.5,0.5,0.5,131
+RF_CATEGORICAL_ONLY,classification_4,0.5,0.5,0.5,129

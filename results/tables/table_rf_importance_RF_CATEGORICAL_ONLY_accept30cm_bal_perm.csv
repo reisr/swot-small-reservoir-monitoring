@@ -1,0 +1,12 @@
+Feature,Importance,Importance_std
+classification_4,0.24047225235774175,0.0013845054198161108
+classification_3,0.08165434235991247,0.00030052022997254744
+classification_1,0.03557094157816184,0.00030573829980825917
+classification_2,0.009672815793800082,0.00010473545543523379
+ancillary_surface_classification_flag_1,0.0,0.0
+ancillary_surface_classification_flag_2,0.0,0.0
+bright_land_flag_0,0.0,0.0
+bright_land_flag_1,0.0,0.0
+classification_5,0.0,0.0
+classification_6,0.0,0.0
+classification_7,0.0,0.0

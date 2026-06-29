@@ -1,0 +1,3 @@
+Dataset,N_pixels,Pct <= 0.10 m,Pct <= 0.25 m,68% (Sigma68) error (m)
+FILTERED,405151,35.46,68.15,0.249
+STATISTICAL + FILTERED,399162,35.99,69.15,0.242
