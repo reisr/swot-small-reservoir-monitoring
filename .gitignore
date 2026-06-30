@@ -16,20 +16,18 @@ __pycache__/
 Thumbs.db
 
 # -----------------------------------------------------------------------------
-# Intermediate workflow outputs (distributed separately via Zenodo)
-# -----------------------------------------------------------------------------
-code/notebooks_executed/
-
-data_processed/swot/metadata/
-data_processed/swot/pixc_merged_bbx/
-data_processed/swot/pixc/
-data_processed/swot/pixcvec/
-data_processed/swot/rf_dataset/
-
-results/filter_outputs/
-
-# -----------------------------------------------------------------------------
 # Local backups
 # -----------------------------------------------------------------------------
 notebooks_original_*.zip
 results_original/
+
+# -----------------------------------------------------------------------------
+# Datasets and intermediate outputs (distributed via Zenodo)
+# -----------------------------------------------------------------------------
+data_processed/
+results/filter_outputs/
+
+# -----------------------------------------------------------------------------
+# Local Pixi environment
+# -----------------------------------------------------------------------------
+.pixi/
