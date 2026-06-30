@@ -2,7 +2,8 @@
 
 ## Overview
 
-This repository contains the code, processed datasets, figures, and tables used in the study.
+This repository contains the source code, reproducible workflow, manuscript figures, and tables used in the study.
+The repository is organized to provide a lightweight and reproducible workflow, while large datasets are archived separately through Zenodo.
 
 The study evaluates the performance of SWOT pixel cloud observations over very small reservoirs in Northeast Brazil and proposes a Random Forest-guided filtering framework to improve water surface elevation (WSE) retrievals.
 
@@ -38,24 +39,24 @@ The analysis includes eight reservoirs located in the Crateús region, Ceará, B
 ## Repository structure
 
 ```text
-RF_paper_github/
+swot-small-reservoir-monitoring/
 ├── code/
-├── data_processed/
 ├── results/
+│   ├── figures/
+│   └── tables/
+├── pixi.toml
+├── pixi.lock
 └── README.md
 ```
+Large processed datasets are distributed separately through Zenodo (see Data availability).
 
 ### code/
 
 Contains the complete processing workflow, including SWOT preprocessing, Random Forest training, filtering experiments, and generation of manuscript figures and tables.
 
-### data_processed/
-
-Contains processed field-reference datasets, SWOT-derived products, metadata, and Random Forest training datasets.
-
 ### results/
 
-Contains manuscript figures, supporting-information figures, manuscript tables, and supporting-information tables.
+Contains manuscript figures, supporting-information figures, manuscript tables, and supporting-information tables. Intermediate filter outputs are distributed separately through Zenodo.
 
 ---
 
@@ -107,40 +108,65 @@ These files allow direct verification of the published results without rerunning
 
 ## Reproducibility
 
-All figures and tables can be regenerated using the notebooks and processed datasets provided in this repository.
+The complete workflow can be reproduced using the notebooks provided in this repository together with the archived datasets available through Zenodo.
 
-The workflow was designed to produce identical results when executed using the supplied processed inputs.
+The recommended execution sequence is:
+
+1. Install the software environment defined by the Pixi configuration files.
+2. Download the archived datasets from Zenodo.
+3. Extract the datasets into the repository root.
+4. Run `00_Run_Pipeline.ipynb`.
+
+The archived datasets are distributed separately to keep the GitHub repository lightweight while ensuring full reproducibility.
 
 ---
 
 ## Intermediate outputs
 
-Intermediate products generated during the evaluation of all Random Forest filtering strategies are not distributed through this repository because of their size (approximately 16 GB).
+Intermediate outputs generated during the evaluation of the Random Forest filtering strategies are distributed separately through Zenodo.
 
-These outputs include:
+These products correspond to:
+
+These products correspond to:
 
 ```text
 results/filter_outputs/
 ```
 
-and can be fully regenerated using:
+and include pixel-level filtering products, diagnostic analyses, ranking outputs, and time-series products generated throughout the filtering workflow and can be fully regenerated using:
 
 ```text
 07_Apply_RF_Filters_and_Build_TimeSeries.ipynb
 08_Postprocessing_panels_synthesis.ipynb
 ```
 
-A compressed archive containing the complete intermediate outputs may be distributed separately if required.
+## Data availability
+
+The complete datasets are distributed through two Zenodo records:
+
+- **Processed datasets** (`processed_datasets.zip`)  
+  DOI: 10.5281/zenodo.21074604
+
+- **Intermediate filter outputs** (`filter_outputs.zip`)  
+  DOI: 10.5281/zenodo.21076058
+
+These archived datasets reproduce the original repository structure and can be extracted directly into the repository root.
+
+## Software environment
+
+The computational environment is defined by the pixi.toml and pixi.lock files included in this repository.
+
+These files allow reconstruction of the software environment used to generate the published results.
 
 ---
 
 ## Version, archived release, and citation
 
-Last updated: July 01, 20266.
-Reis Alencar Oliveira
+Last updated: July 01, 2026.
+Rafael Reis Alencar Oliveira
 
-If you use this repository, please cite:
+If you use this repository, please cite the associated manuscript:
 
-Reis Alencar Oliveira, Gosset, M. & Rodrigues Martins, E. S.cRandom Forest–Guided Filtering of SWOT Pixel Cloud Data for Monitoring Very Small Reservoirs in Semiarid Brazil. *Water Resources Research*, in review.
+Oliveira, R. R. A.; Gosset, M. & Martins, E. S. R. Random Forest–Guided Filtering of SWOT Pixel Cloud Data for Monitoring Very Small Reservoirs in Semiarid Brazil. *Water Resources Research*, under review.
 
 We welcome feedback, questions, and suggestions. Please contact Rafael Oliveira (reis.rafaeu@gmail.com) and Marielle Gosset (marielle.gosset@ird.fr).
