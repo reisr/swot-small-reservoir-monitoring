@@ -25,6 +25,7 @@ fiona = "1.10.*"
 gdal = "3.10.*"
 rasterio = "1.4.*"
 cartopy = "0.25.*"
+jupyterlab = ">=4.6.1,<5"
 
 [tasks]
 check = "python -c \"import numpy, pandas, geopandas, shapely, scipy, xarray, matplotlib, contextily, sklearn; print('Environment OK')\""
