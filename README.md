@@ -108,16 +108,17 @@ These files allow direct verification of the published results without rerunning
 
 ## Reproducibility
 
-The complete workflow can be reproduced using the notebooks provided in this repository together with the archived datasets available through Zenodo.
+This repository provides the complete computational workflow used to generate the results presented in the manuscript. All analyses can be reproduced using the notebooks available in this repository together with the archived datasets available through Zenodo.
 
-The recommended execution sequence is:
+The recommended workflow is:
 
-1. Install the software environment defined by the Pixi configuration files.
-2. Download the archived datasets from Zenodo.
-3. Extract the datasets into the repository root.
-4. Run `00_Run_Pipeline.ipynb`.
+1. Clone this repository.
+2. Recreate the computational environment using the provided `pixi.toml` and `pixi.lock` files (`pixi install`).
+3. Download the archived datasets from Zenodo.
+4. Extract the datasets into the repository root.
+5. Run `00_Run_Pipeline.ipynb`.
 
-The archived datasets are distributed separately to keep the GitHub repository lightweight while ensuring full reproducibility.
+The archived datasets are distributed separately to keep the GitHub repository lightweight while ensuring full computational reproducibility.
 
 ---
 
