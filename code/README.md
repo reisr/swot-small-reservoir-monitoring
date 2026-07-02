@@ -6,6 +6,7 @@ This directory contains the notebooks used to preprocess SWOT observations, gene
 
 ## Workflow Overview
 
+The workflow can be executed either notebook-by-notebook or automatically through the master pipeline.
 The processing chain is organized into sequential notebooks:
 
 ```text
@@ -27,18 +28,20 @@ code/notebooks/
 
 ### 00_Run_Pipeline.ipynb
 
-Master execution notebook used to run the complete workflow sequentially.
+Master execution notebook used to run the complete workflow sequentially. By default, Notebook 02 is excluded from the execution sequence because it requires the original SWOT L2_HR PIXC and PIXCVec NetCDF products, which are not distributed with this repository.The remaining notebooks reproduce all published analyses using the archived processed datasets available through Zenodo.
+
+The pipeline executes notebooks using the local Jupyter python3 kernel. Before running the pipeline, ensure that the desired environment (e.g., the Pixi environment described in the repository) is active.
 
 ---
 
 ### 01_Figure_Field_Reference_Dataset.ipynb
 
 Generates figures describing the field-reference datasets, including bathymetry, contour masks, DEM visualizations, and monitoring information.
+Only the Carrapateira field-reference figure is included in the main manuscript and distributed in the repository. Figures for the remaining reservoirs can be generated using this notebook.
 
 Outputs:
 
 * Field-reference figures
-* DEM overview figures
 
 ---
 

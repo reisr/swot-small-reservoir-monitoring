@@ -118,7 +118,7 @@ The recommended workflow is:
 4. Extract the datasets into the repository root.
 5. Run `00_Run_Pipeline.ipynb`.
 
-The archived datasets are distributed separately to keep the GitHub repository lightweight while ensuring full computational reproducibility.
+The archived datasets are distributed separately to keep the GitHub repository lightweight while ensuring full computational reproducibility. The archived preserve the intermediate processing stages of the workflow, allowing complete reproduction of the manuscript results without requiring access to the original SWOT NetCDF products.
 
 ---
 
@@ -158,6 +158,14 @@ These archived datasets reproduce the original repository structure and can be e
 The computational environment is defined by the pixi.toml and pixi.lock files included in this repository.
 
 These files allow reconstruction of the software environment used to generate the published results.
+
+## License
+
+The source code in this repository is distributed under the MIT License.
+
+The archived datasets distributed through Zenodo are released under the Creative Commons Attribution 4.0 International (CC BY 4.0) license.
+
+If you use this code or the accompanying datasets in scientific work, please cite the associated manuscript.
 
 ---
 
