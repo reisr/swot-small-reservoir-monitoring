@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: SWOT Small Reservoir Monitoring Workflow
+message: "If you use this software, please cite it as follows."
+type: software
+
+authors:
+  - family-names: Oliveira
+    given-names: Rafael R. A.
+    orcid: 0000-0003-4509-3610
+
+  - family-names: Gosset
+    given-names: Marielle
+    orcid: 0000-0003-1064-7003   
+
+  - family-names: Martins
+    given-names: Eduardo S. R.
+    orcid: 0000-0002-9858-2541
+
+references:
+  - type: article
+    title: "Random Forest–Guided Filtering of SWOT Pixel Cloud Data for Monitoring Very Small Reservoirs in Semiarid Brazil"
+    authors:
+      - family-names: Oliveira
+        given-names: Rafael R. A.
+      - family-names: Gosset
+        given-names: Marielle
+      - family-names: Martins
+        given-names: Eduardo S. R.
+    journal: Water Resources Research
+    status: under review
+
+version: 1.0.0
+
+license: MIT
+
+repository-code: https://github.com/reisr/swot-small-reservoir-monitoring
