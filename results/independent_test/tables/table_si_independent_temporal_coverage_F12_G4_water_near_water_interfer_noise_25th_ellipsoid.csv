@@ -1,0 +1,10 @@
+lake_id,name,area_km2,nobs_pixc_filtered,npairs_pixc_filtered,nobs_lakesp,npairs_lakesp,coverage_gain_n,coverage_gain_pct
+6320023972,Igrejinha,0.1536,64,,21,,43.0,205.0
+6320023642,Trapia,0.3144,89,,57,,32.0,56.0
+6320026002,Batalhão,0.9384,92,65.0,78,56.0,14.0,18.0
+6320016342,Colina,1.7535,0,,0,,,
+6320031632,São José III,2.5079,89,89.0,77,77.0,12.0,16.0
+6320030412,Sucesso,3.593,63,,0,,,
+6320024872,Realejo,4.86,92,92.0,79,79.0,13.0,16.0
+6320024492,Carnaubal,11.2237,92,92.0,81,81.0,11.0,14.0
+6320019522,Flor do Campo,18.7509,92,92.0,79,79.0,13.0,16.0

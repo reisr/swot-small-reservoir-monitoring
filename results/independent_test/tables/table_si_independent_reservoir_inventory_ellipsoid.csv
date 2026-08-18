@@ -1,0 +1,11 @@
+name,folder,lake_id,area_km2,role,has_reference_wse
+Governo,governo,6320027232,,development_control,True
+Igrejinha,igrejinha,6320023972,0.1536,independent,False
+Trapia,trapia,6320023642,0.3144,independent,False
+Batalhão,batalhao,6320026002,0.9384,independent,True
+Colina,colina,6320016342,1.7535,independent,True
+São José III,saojoseiii,6320031632,2.5079,independent,True
+Sucesso,sucesso,6320030412,3.593,independent,True
+Realejo,realejo,6320024872,4.86,independent,True
+Carnaubal,carnaubal,6320024492,11.2237,independent,True
+Flor do Campo,flordocampo,6320019522,18.7509,independent,True
