@@ -17,7 +17,7 @@ The methodological development is based on eight monitored reservoirs located in
 
 The workflow investigates the physical drivers of SWOT WSE uncertainty and translates them into operational filtering strategies for small-reservoir monitoring.
 
-An additional independent evaluation applies the selected filtering strategy without retraining or threshold recalibration to reservoirs outside the development dataset. In this evaluation, reservoir polygons from the SWOT Prior Lake Database (PLD) are used to identify PIXC observations, and temporal coverage is compared with the standard LakeSP product. Local water-level records are used as independent relative WSE references where available.
+An additional independent evaluation applies the selected filtering strategy without retraining or threshold recalibration to 13 reservoirs in Ceará and Pernambuco, outside the development dataset. In this evaluation, reservoir polygons from the SWOT Prior Lake Database (PLD) are used to identify PIXC observations, and temporal coverage is compared with the standard LakeSP product. Local water-level records are used as independent relative WSE references where available.
 
 Governo reservoir, which belongs to the original development dataset, is additionally processed using the PLD-based independent-test implementation and retained as a development control. Because high-quality field WSE observations are available for this reservoir, the PLD-based and original dynamic-mask series can also be directly evaluated against the same field reference using the accuracy metrics adopted in the development analysis.
 
@@ -42,21 +42,25 @@ The methodological development includes eight reservoirs located in the Crateús
 
 ### Independent evaluation
 
-The independent evaluation uses nine additional reservoirs spanning a substantially broader range of reservoir sizes:
+The independent evaluation includes 13 reservoirs in Ceará (CE) and Pernambuco (PE), spanning a broad range of reservoir sizes:
 
-| Reservoir     | Reservoir ID | Area (km²) |
-| ------------- | ------------ | ---------: |
-| Igrejinha     | 6320023972   |     0.1536 |
-| Trapia        | 6320023642   |     0.3144 |
-| Batalhão      | 6320026002   |     0.9384 |
-| Colina        | 6320016342   |     1.7535 |
-| São José III  | 6320031632   |     2.5079 |
-| Sucesso       | 6320030412   |     3.5930 |
-| Realejo       | 6320024872   |     4.8600 |
-| Carnaubal     | 6320024492   |    11.2237 |
-| Flor do Campo | 6320019522   |    18.7509 |
+| State | Reservoir       | Reservoir ID | Area (km²) |
+| ----- | --------------- | ------------ | ---------: |
+| CE    | Igrejinha       | 6320023972   |     0.1536 |
+| CE    | Trapiazinho     | 6320023642   |     0.3144 |
+| CE    | Batalhão        | 6320026002   |     0.9384 |
+| CE    | São José III    | 6320031632   |     2.5079 |
+| CE    | Sucesso         | 6320030412   |     3.5930 |
+| CE    | Realejo         | 6320024872   |     4.8600 |
+| CE    | Carnaubal       | 6320024492   |    11.2237 |
+| CE    | Flor do Campo   | 6320019522   |    18.7509 |
+| PE    | Açude do Trecho | 6340027682   |     0.0500 |
+| PE    | Santa Rita      | 6340027322   |     0.1300 |
+| PE    | Cacimba         | 6340027692   |     0.2200 |
+| PE    | Saco II         | 6340027763   |     3.3500 |
+| PE    | Algodões        | 6340031992   |     4.4100 |
 
-Governo (`6320027232`) is additionally processed with the independent-test implementation as a **development control**. This provides a direct comparison between the original dynamic-mask workflow and the new PLD-based implementation using the same reservoir, SWOT observations, filtering strategy, and field WSE reference.
+Governo (`6320027232`) is additionally processed with the independent-test implementation as a **development control**. This provides a direct comparison between the original dynamic-mask workflow and the PLD-based implementation using the same reservoir, SWOT observations, filtering strategy, and field WSE reference.
 
 ---
 
@@ -107,8 +111,8 @@ data_processed/independent_test/
 
 where:
 
-* `lakesp/` contains LakeSP observations used for product comparison and, where applicable, vertical alignment of local water-level records;
-* `reference_wse/` contains local-agency water-level time series used as independent temporal WSE references;
+* `lakesp/` contains LakeSP observations used for product comparison;
+* `reference_wse/` contains local-agency water-level time series used as independent relative WSE references where available;
 * `processed/` contains PIXC observations selected using PLD reservoir polygons and the resulting cycle-level WSE time series.
 
 ### results/
@@ -186,7 +190,7 @@ REFERENCE = "ellipsoid"
 
 The geoid-based variables are retained for transparency and reproducibility.
 
-For the independent evaluation, local-agency water-level records are treated as relative WSE references when no direct geodetic vertical reference is available. A constant vertical offset is estimated independently from coincident LakeSP observations for reservoirs where both datasets are available.
+For reservoirs with local-agency WSE records but without a common absolute vertical reference, relative performance is evaluated by removing a product-specific median offset from the SWOT–reference residuals before computing the relative WSE metrics.
 
 Governo is an exception because the original field reference used during model development is available in the common vertical reference system, allowing direct absolute WSE error assessment of both processing approaches.
 
@@ -203,7 +207,7 @@ The repository includes:
 * Independent-test WSE figures (`results/independent_test/figures/`)
 * Independent-test inventory and temporal-coverage tables (`results/independent_test/tables/`)
 
-The independent-test results include reservoir-level WSE time series and a multi-reservoir comparison panel, together with tables documenting the independent reservoir inventory and temporal observation coverage of PIXC Filtered and LakeSP.
+The independent-test results include reservoir-level WSE time series and multi-reservoir comparison panels, together with tables documenting reservoir characteristics, temporal observation coverage, and relative WSE performance of PIXC Filtered and LakeSP where local reference data are available.
 
 The development-control analysis for Governo additionally compares the PLD-based and original dynamic-mask PIXC Filtered series against the same field reference, allowing direct evaluation of accuracy and temporal coverage under both spatial-selection approaches.
 
@@ -265,10 +269,10 @@ and are generated by:
 
 The complete datasets are distributed through two Zenodo records:
 
-- **Processed datasets** (`processed_datasets.zip`)  
+- **Processed datasets** (`processed_datasets.zip`)
   DOI: 10.5281/zenodo.21074604
 
-- **Intermediate filter outputs** (`filter_outputs.zip`)  
+- **Intermediate filter outputs** (`filter_outputs.zip`)
   DOI: 10.5281/zenodo.21076058
 
 Updated versions of these records include the datasets required for the independent evaluation while preserving the repository directory structure.
@@ -305,7 +309,7 @@ If you use this code or the accompanying datasets in scientific work, please cit
 
 ## Version, archived release, and citation
 
-Last updated: August 18, 2026.  
+Last updated: August 28, 2026.
 Rafael Reis Alencar Oliveira
 
 If you use this repository, please cite the associated manuscript:

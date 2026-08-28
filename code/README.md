@@ -23,7 +23,9 @@ The complete workflow is distributed across complementary resources to ensure lo
 
 The GitHub repository hosts the active development of the workflow, whereas archived software releases and processed datasets are preserved in Zenodo to ensure long-term reproducibility. The original SWOT Level-2 products are publicly distributed through CNES Hydroweb.Next and NASA Earthdata.
 
-Updated versions of the Zenodo records include the datasets required for the independent evaluation while preserving the repository directory structure.
+Processed independent-test datasets required to reproduce the downstream analyses are archived in Zenodo, while the original SWOT PIXC products needed to repeat the PLD-based source-data selection must be obtained separately.
+
+Updated versions of the Zenodo records include the independent-evaluation datasets while preserving the repository directory structure.
 
 ---
 
@@ -209,7 +211,7 @@ Independent temporal coverage assessment
 
 LakeSP observations are processed independently and compared with PIXC Filtered temporal coverage.
 
-Where local-agency water-level records are available but do not share a common absolute vertical reference, a single constant offset derived from coincident LakeSP observations is applied to the local series to preserve its temporal variability while enabling comparison with SWOT WSE.
+Where local-agency water-level records are available but do not share a common GNSS-based vertical datum with SWOT, relative performance is evaluated by removing a product-specific median offset from the SWOT–reference residuals before computing the relative WSE metrics.
 
 Governo reservoir, which belongs to the original development dataset, is additionally processed as a development control. Its PLD-based PIXC Filtered series is compared with the original dynamic-mask series and LakeSP using the same field WSE reference. Absolute accuracy is evaluated using the development metrics, including Sigma68 of absolute WSE error and RMSE.
 
@@ -218,7 +220,7 @@ Inputs:
 - `data_processed/independent_test/lakesp/`
 - `data_processed/independent_test/reference_wse/`
 - PLD reservoir database
-- SWOT PIXC observations used by the independent evaluation
+- Original SWOT PIXC observations, obtained separately from CNES Hydroweb.Next or NASA Earthdata when reproducing the PLD-based spatial-selection step from source data
 
 Intermediate outputs:
 
@@ -290,6 +292,7 @@ This workflow reproduces:
 - Supporting Information tables;
 - independent-test reservoir time series;
 - independent temporal-coverage comparisons;
+- independent relative WSE performance metrics;
 - PLD versus dynamic-mask development-control evaluation for Governo.
 
 The core workflow has been successfully validated from a clean repository clone on:

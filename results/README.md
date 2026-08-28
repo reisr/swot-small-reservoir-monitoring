@@ -158,7 +158,7 @@ The synthesis panel follows:
 figure_panel_WSE_independent_by_reservoirs_<filter_name>_<reference>.jpg
 ```
 
-The panel compares PIXC Filtered and LakeSP temporal coverage across the independent reservoirs and includes local-agency WSE references where available.
+The synthesis panels compare the PIXC Filtered and LakeSP WSE time series and temporal coverage across the independent reservoirs, including local-agency WSE references where available.
 
 Governo reservoir is included as a development control. For this reservoir, the PLD-based PIXC Filtered series, the original dynamic-mask PIXC Filtered series, and LakeSP are directly compared against the same field WSE reference. The panel reports the corresponding number of paired observations, Sigma68 of absolute WSE error, and RMSE.
 
@@ -171,6 +171,8 @@ Current outputs include:
 ```text
 table_si_independent_reservoir_inventory_ellipsoid.csv
 table_si_independent_temporal_coverage_F12_G4_water_near_water_interfer_noise_25th_ellipsoid.csv
+table_independent_relative_metrics_all_pairs_F12_G4_water_near_water_interfer_noise_25th_ellipsoid.csv
+table_governo_development_control_accuracy_F12_G4_water_near_water_interfer_noise_25th_ellipsoid.csv
 ```
 
 These tables document:
@@ -247,7 +249,7 @@ DOI: 10.5281/zenodo.21076058
 
 Updated versions of these records include the datasets required for Notebook 09 while preserving the repository directory structure.
 
-All manuscript figures, tables, and independent-test outputs included in this repository can be regenerated using the archived datasets together with the notebooks provided in the `code/` directory.
+The archived processed datasets together with the notebooks provided in the `code/` directory allow reproduction of the downstream analyses, manuscript figures, tables, and reported independent-test results. Repeating the PLD-based PIXC spatial-selection step from source data additionally requires the original SWOT PIXC products, which must be obtained separately.
 
 The archived filter outputs are intended primarily for transparency, inspection of intermediate products, and verification of the complete filtering workflow.
 
@@ -281,6 +283,7 @@ Together, these notebooks reproduce:
 - filtering diagnostics;
 - reservoir-level WSE time series;
 - independent temporal-coverage comparisons;
+- independent relative WSE performance metrics;
 - PLD-based independent evaluation products;
 - the Governo development-control comparison between PLD, dynamic-mask PIXC filtering, and LakeSP.
 
