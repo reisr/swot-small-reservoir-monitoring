@@ -4,7 +4,7 @@
 
 This guide describes how to reproduce the complete workflow developed for the accompanying manuscript:
 
-> **Random Forest-guided filtering of SWOT pixel cloud data for monitoring very small reservoirs in semiarid Brazil**
+> **Assessment and Improvement of SWOT Water-Level Products for Very Small Reservoirs: Use Case in Semiarid Brazil**
 
 It explains how to:
 
