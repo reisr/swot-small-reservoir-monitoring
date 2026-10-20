@@ -18,7 +18,7 @@ authors:
 
 references:
   - type: article
-    title: "Random Forest–Guided Filtering of SWOT Pixel Cloud Data for Monitoring Very Small Reservoirs in Semiarid Brazil"
+    title: "Assessment and Improvement of SWOT Water-Level Products for Very Small Reservoirs: Use Case in Semiarid Brazil"
     authors:
       - family-names: Oliveira
         given-names: Rafael R. A.
@@ -26,7 +26,7 @@ references:
         given-names: Marielle
       - family-names: Martins
         given-names: Eduardo S. R.
-    journal: Water Resources Research
+    journal: JSTARS IEEE
     status: under review
 
 version: 1.0.0
