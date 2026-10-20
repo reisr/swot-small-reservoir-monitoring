@@ -1,4 +1,4 @@
-# Random Forest–Guided Filtering of SWOT Pixel Cloud Data for Monitoring Very Small Reservoirs in Semiarid Brazil
+# Assessment and Improvement of SWOT Water-Level Products for Very Small Reservoirs: Use Case in Semiarid Brazil
 
 ## Overview
 
@@ -314,6 +314,6 @@ Rafael Reis Alencar Oliveira
 
 If you use this repository, please cite the associated manuscript:
 
-Oliveira, R. R. A.; Gosset, M. & Martins, E. S. R. *Random Forest–Guided Filtering of SWOT Pixel Cloud Data for Monitoring Very Small Reservoirs in Semiarid Brazil.*
+Oliveira, R. R. A.; Gosset, M. & Martins, E. S. R. *Assessment and Improvement of SWOT Water-Level Products for Very Small Reservoirs: Use Case in Semiarid Brazil.*
 
 We welcome feedback, questions, and suggestions. Please contact Rafael Oliveira (reis.rafaeu@gmail.com) and Marielle Gosset (marielle.gosset@ird.fr).
