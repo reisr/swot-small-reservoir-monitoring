@@ -3,7 +3,7 @@
 This directory contains the complete computational workflow developed for the manuscript:
 
 > **Oliveira, R. R. A., Gosset, M., & Martins, E. S. R.**
-> *Random Forest–Guided Filtering of SWOT Pixel Cloud Data for Monitoring Very Small Reservoirs in Semiarid Brazil.*
+> *Assessment and Improvement of SWOT Water-Level Products for Very Small Reservoirs: Use Case in Semiarid Brazil.*
 
 The workflow preprocesses SWOT observations, builds the Random Forest filtering framework, evaluates filter performance, applies the selected filtering strategy to an independent reservoir dataset, and reproduces the figures, tables, and analyses presented in the manuscript.
 
