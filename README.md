@@ -38,7 +38,7 @@ The methodological development includes eight reservoirs located in the Crateús
 | Marcelo      | 6320024622   |   -40.685 |   -5.179 |       0.22 |       0.40 |        20_164L |
 | Palmares     | 6320029102   |   -40.502 |   -5.297 |       0.43 |       0.46 |        20_164L |
 | Varzea       | 6320019482   |   -40.736 |   -5.554 |       0.88 |       1.04 |        20_164L |
-| Violete      | 6330149942   |   -40.646 |   -5.039 |       1.99 |       3.16 |        20_163L |
+| Violete      | 6330149942   |   -40.646 |   -5.039 |       1.87 |       3.16 |        20_163L |
 
 ### Independent evaluation
 
