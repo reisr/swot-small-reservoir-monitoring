@@ -1,28 +1,22 @@
-# User Guide
+# User Guide — SWOT Small Reservoir Monitoring Workflow
 
-## Reproducing the SWOT Small Reservoir Monitoring Workflow
+[Published article](https://doi.org/10.3390/rs0004722203) · [Software v1.0.0](https://doi.org/10.5281/zenodo.21280166) · [Processed datasets](https://doi.org/10.5281/zenodo.21074604) · [Filter outputs](https://doi.org/10.5281/zenodo.21076058)
 
-This guide describes how to reproduce the complete workflow developed for the accompanying manuscript:
+This guide covers the original workflow for *Assessment and Improvement of SWOT Water-Level Products for Very Small Reservoirs: Use Case in Semiarid Brazil*.
 
-> **Assessment and Improvement of SWOT Water-Level Products for Very Small Reservoirs: Use Case in Semiarid Brazil**
+**Version scope.** Version 1.0.0 includes Notebooks 00–09. The sensitivity analyses in Supplementary Tables S4, S5, and S7 and the revised plotting routines are planned for version 1.1.0. Some figure layouts differ from those in the published article.
 
-It explains how to:
-
-- Configure the software environment;
-- Download the archived datasets;
-- Execute the core development workflow;
-- Execute the independent evaluation;
-- Reproduce the reported figures and tables.
+For the shortest route from the archived masked datasets, complete Sections 2–6 and run Notebooks 04–08 in order. Run Notebook 09 separately for the independent evaluation (Section 8).
 
 ---
 
-# 1. Repository Overview
+## 1. Repository Overview
 
-The project consists of four complementary components.
+The project uses four complementary resources.
 
 | Component | Description |
 |-----------|-------------|
-| GitHub repository | Source code, notebooks, documentation, and workflow |
+| GitHub repository or Zenodo software archive | Source code, notebooks, documentation, and workflow |
 | Zenodo – Processed datasets | Input and processed datasets required to reproduce the analyses, including the independent evaluation |
 | Zenodo – Filter outputs | Intermediate Random Forest outputs used throughout the development workflow |
 | CNES Hydroweb.Next / NASA Earthdata | Original SWOT products (required only to regenerate the NetCDF preprocessing stages or the PLD-based PIXC spatial selection in Notebook 09) |
@@ -33,20 +27,20 @@ Governo reservoir, which belongs to the original development dataset, is additio
 
 ---
 
-# 2. System Requirements
+## 2. System Requirements
 
-The workflow has been successfully tested on:
+The core development workflow was tested on the following systems.
 
 - Windows 11
 - Ubuntu 22.04 LTS
 - Linux HPC environment (HAWK)
 
-Requirements:
+**Requirements**
 
-- Git
+- Git for cloning the repository, or a ZIP extractor for the archived software
 - Pixi package manager
 - Internet connection
-- Approximately 15 GB of available disk space
+- Disk space for both downloads (8.8 GB combined), the extracted data (approximately 30 GB), the Pixi environment, and new outputs. Allow at least 45 GB as a planning estimate, with additional space for raw SWOT files or repeated runs.
 
 > **Note**
 >
@@ -54,50 +48,37 @@ Requirements:
 
 ---
 
-# 3. Clone the Repository
+## 3. Clone the Repository
 
-Clone the repository using either HTTPS or SSH.
+Choose one of the two Git commands below. Alternatively, download `RF_paper_github.zip` from [Zenodo v1.0.0](https://doi.org/10.5281/zenodo.21280166) and extract it. Use the directory containing `pixi.toml` and `pixi.lock` as the repository root throughout this guide.
 
-## HTTPS
+### HTTPS
 
 ```bash
 git clone https://github.com/reisr/swot-small-reservoir-monitoring.git
 ```
 
-## SSH
+### SSH
 
 ```bash
 git clone git@github.com:reisr/swot-small-reservoir-monitoring.git
 ```
 
-### Possible SSH Issue
-
-If you receive the following message:
-
-```text
-Permission denied (publickey)
-```
-
-either:
-
-- configure your GitHub SSH key;
-- or clone the repository using HTTPS.
+If Git reports `Permission denied (publickey)`, configure your GitHub SSH key or use HTTPS.
 
 ---
 
-# 4. Install Pixi
+## 4. Install Pixi
 
-Install Pixi following the official instructions:
+Follow the [official Pixi installation instructions](https://pixi.sh/latest/) for your operating system.
 
-https://pixi.sh/latest/
-
-or use:
+On Linux, you can also run the following command.
 
 ```bash
 curl -fsSL https://pixi.sh/install.sh | sh
 ```
 
-Verify the installation:
+Check the installed version with this command.
 
 ```bash
 pixi --version
@@ -105,15 +86,15 @@ pixi --version
 
 ---
 
-# 5. Create the Software Environment
+## 5. Create the Software Environment
 
-Inside the repository directory, execute:
+Open a terminal in the repository root. If you just cloned the repository, run `cd swot-small-reservoir-monitoring`. For the Zenodo ZIP, open the extracted `RF_paper_github` directory containing `pixi.toml`. Then run
 
 ```bash
 pixi install
 ```
 
-Verify that the environment has been correctly created:
+Check the environment with this command.
 
 ```bash
 pixi info
@@ -121,21 +102,18 @@ pixi info
 
 ---
 
-# 6. Download the Archived Datasets
+## 6. Download the Archived Datasets
 
-Download the archived datasets from Zenodo:
+Download both archives and extract them directly into the repository root. Preserve the directory structure and avoid creating an extra folder named after each ZIP file.
 
-- **Processed datasets** (`processed_datasets.zip`)
-  DOI: 10.5281/zenodo.21074604
+| Zenodo download | Size | Expected directory after extraction |
+|---|---:|---|
+| [`processed_datasets.zip`](https://doi.org/10.5281/zenodo.21074604) | 3.6 GB | `data_processed/` |
+| [`filter_outputs.zip`](https://doi.org/10.5281/zenodo.21076058) | 5.2 GB | `results/filter_outputs/` |
 
-- **Intermediate filter outputs** (`filter_outputs.zip`)
-  DOI: 10.5281/zenodo.21076058
+The first archive includes the processed inputs for the independent evaluation. The second includes the original Governo time series used as a control in Notebook 09.
 
-Updated versions of these records include the datasets required for the independent evaluation.
-
-Extract the archives directly into the repository root, preserving the archived directory structure.
-
-The repository should then have the following structure:
+Check the extracted folders against this layout. The root folder name depends on how you obtained the software.
 
 ```text
 swot-small-reservoir-monitoring/
@@ -150,6 +128,7 @@ swot-small-reservoir-monitoring/
 │   │   └── reference_wse/
 │   └── swot/
 ├── results/
+│   ├── filter_outputs/
 │   ├── figures/
 │   ├── tables/
 │   └── independent_test/
@@ -163,7 +142,7 @@ swot-small-reservoir-monitoring/
 
 ---
 
-# 7. Repository Structure
+## 7. Repository Structure
 
 | Directory | Description |
 |-----------|-------------|
@@ -172,13 +151,14 @@ swot-small-reservoir-monitoring/
 | `data_processed/gis/` | Geographic reference data used by the workflow |
 | `data_processed/swot/` | Processed SWOT datasets used by the development workflow |
 | `data_processed/independent_test/` | Inputs and processed datasets used by the independent evaluation |
+| `results/filter_outputs/` | Intermediate outputs for the 18 filtering strategies, including time-series audits |
 | `results/figures/` | Main and supporting figures from the development analysis |
 | `results/tables/` | Main and supporting tables from the development analysis |
 | `results/independent_test/` | Figures and tables generated by the independent evaluation |
 | `README.md` | Repository overview, workflow summary, and data availability |
 | `USER_GUIDE.md` | Detailed instructions for reproducing the workflow |
 
-The independent-test data directory contains:
+Check the layout of the independent evaluation inputs.
 
 ```text
 data_processed/independent_test/
@@ -187,21 +167,23 @@ data_processed/independent_test/
 └── reference_wse/
 ```
 
-where:
+**Directory contents**
 
-- `lakesp/` contains LakeSP observations used for product comparison;
-- `reference_wse/` contains local-agency WSE time series used as independent relative references where available;
+- `lakesp/` contains LakeSP observations used for product comparison
+- `reference_wse/` contains local-agency WSE time series used as independent relative references where available
 - `processed/` contains the PLD-selected PIXC dataset and cycle-level WSE products generated by Notebook 09.
 
 ---
 
-# 8. Running the Workflow
+## 8. Running the Workflow
 
-Two execution modes are available.
+Open the notebooks in Jupyter using the Pixi environment. If you use JupyterLab and it is installed in that environment, start it from the repository root with `pixi run jupyter lab`.
 
-## Option A — Execute the Core Development Workflow
+Use `REFERENCE = "ellipsoid"` wherever the vertical reference is configurable to reproduce the study. The processed development data also retain geoid-referenced values. Keep a separate copy of any outputs you want to preserve before rerunning a notebook that writes to the same paths.
 
-Open:
+### Option A — Execute the Core Development Workflow
+
+Open the master notebook in Jupyter.
 
 ```text
 code/notebooks_original/00_Run_Pipeline.ipynb
@@ -209,68 +191,59 @@ code/notebooks_original/00_Run_Pipeline.ipynb
 
 Execute all cells.
 
-The pipeline automatically executes:
+The pipeline runs Notebooks 01, 03, 04, 05, 06, 07, and 08 in sequence.
 
-- Notebook 01
-- Notebook 03
-- Notebook 04
-- Notebook 05
-- Notebook 06
-- Notebook 07
-- Notebook 08
-
-### Why is Notebook 02 skipped?
+#### Why is Notebook 02 skipped?
 
 Notebook 02 requires the original SWOT Level-2 HR PIXC and PIXCVec NetCDF products.
 
 Since these products are **not redistributed** with the GitHub repository, Notebook 02 is excluded from the default execution sequence. The processed datasets required by the downstream notebooks are restored from the Zenodo archive.
 
-### Independent evaluation
+#### Independent evaluation
 
-After reproducing the core development workflow, execute:
+Run the independent evaluation separately using this notebook.
 
 ```text
 code/notebooks_original/09_Apply_RF_Filter_Independent_Test.ipynb
 ```
 
-Notebook 09 applies the selected RF-guided filter to the independent reservoirs without retraining or recalibrating the Random Forest model or filter thresholds.
+Notebook 09 applies the selected strategy (`F12_G4`) to 13 independent reservoirs without retraining the Random Forest or recalibrating its thresholds. Governo serves as a separate development control.
 
-Its main processing sequence is:
+**Using archived pixels.** Check that `data_processed/independent_test/processed/pixc_pld_filtered.csv` exists. This checkpoint contains pixels selected by PLD polygons. The RF-guided filtering step follows spatial selection.
 
-```text
-PLD reservoir polygon
-        ↓
-PIXC spatial selection
-        ↓
-Frozen RF-guided filter
-        ↓
-Within-pass statistical cleaning (P10–P90 and ±2σ)
-        ↓
-Weighted cycle-level WSE
-        ↓
-Temporal IQR filtering
-        ↓
-Independent temporal coverage assessment
-```
+If your copy validates the PLD before reading the checkpoint and the local PLD file is unavailable, use the following shortcut in a working copy of Notebook 09.
+
+1. Run the configuration and independent reservoir inventory cells.
+2. Skip the PLD validation, PIXC discovery helpers, and spatial extraction cells. Run this cell instead.
+
+   ```python
+   PIXC_CHECKPOINT = processed_output_root / "pixc_pld_filtered.csv"
+   pixc = pd.read_csv(PIXC_CHECKPOINT)
+   ```
+
+3. Resume at **Build PIXC WSE variables and uncertainty** and run the remaining cells in order. This route bypasses geometry validation and spatial selection. Use Section 9 to repeat those steps from source data.
+
+**Processing sequence.** The notebook applies the frozen filter, screens pixels within each pass (P10–P90 and ±2σ), calculates weighted cycle-level water surface elevation (WSE), applies temporal IQR filtering, and evaluates coverage.
 
 LakeSP is evaluated independently and is not subjected to the PIXC temporal IQR filter.
 
-Where local-agency WSE records do not share a common GNSS-based vertical datum with SWOT, relative performance is evaluated by removing a product-specific median offset from the SWOT–reference residuals before computing the relative WSE metrics.
+Where the local reference and SWOT use different vertical datums, Notebook 09 computes SWOT WSE minus the local reference for each matched observation. For each reservoir and product, it subtracts the median of the paired residuals before calculating the 68th percentile of absolute residuals and the root mean square error (RMSE). Both relative metrics are expressed in meters.
 
 Governo is additionally processed as a development control. Its PLD-based filtered WSE and the original dynamic-mask filtered WSE are compared directly against the same field reference using the accuracy metrics adopted in the development workflow, including Sigma68 and RMSE.
 
 ---
 
-## Option B — Execute Individual Notebooks
+### Option B — Execute Individual Notebooks
 
-Individual notebooks may be executed independently to:
+Run individual notebooks once their inputs are available. Choose the sequence that matches your starting point.
 
-- modify parameters;
-- rerun specific processing stages;
-- develop additional analyses;
-- reproduce only the development workflow or only the independent evaluation.
+| Starting point | Sequence |
+|---|---|
+| Archived masked development data | 04 → 05 → 06 → 07 → 08 |
+| Original development NetCDF files and field inputs | 01 → 02 → 03 → 04 → 05 → 06 → 07 → 08 |
+| Archived independent pixels, filter dictionary, and control outputs | 09, following the checkpoint instructions above |
 
-The workflow is organized into nine main notebooks:
+The table summarizes the role of each notebook.
 
 | Notebook | Description |
 |----------|-------------|
@@ -286,41 +259,36 @@ The workflow is organized into nine main notebooks:
 
 ---
 
-# 9. Reprocessing the Original SWOT Products (Optional)
+## 9. Reprocessing the Original SWOT Products (Optional)
 
-Notebook:
+Use `02_Process_NetCDF_to_CSV_PIXC_PIXCVec_Merge_BBXClip.ipynb` to regenerate the development inputs from the original SWOT Level-2 HR PIXC and PIXCVec NetCDF products.
 
-```text
-02_Process_NetCDF_to_CSV_PIXC_PIXCVec_Merge_BBXClip.ipynb
-```
-
- is intended for users wishing to regenerate the processed development datasets from the original SWOT Level-2 HR PIXC and PIXCVec NetCDF products.
-
-To execute this notebook, users must:
+Follow these steps to process the original files.
 
 1. Download the original SWOT Level-2 HR PIXC and PIXCVec NetCDF products from CNES Hydroweb.Next or NASA Earthdata.
 2. Update the corresponding input paths.
-3. Execute Notebook 02.
+3. Execute Notebook 02, then Notebook 03 to apply the dynamic masks.
 
 This preprocessing step is **optional** and is **not required** to reproduce the development results when the processed Zenodo datasets are restored.
 
 Notebook 09 also requires access to the original SWOT PIXC products when the user wishes to reproduce the PLD-based spatial selection step from source data. These original SWOT products are not redistributed through this repository or Zenodo and must be obtained separately from CNES Hydroweb.Next or NASA Earthdata.
 
-The Zenodo archives provide the processed independent-test products required to reproduce the downstream analyses and reported results without repeating the original PIXC spatial-selection step.
+To repeat spatial selection in Notebook 09, set `PLD_PATH` to your local PLD database and `PIXC_INPUT_DIRS` to the source directories for Ceará and Pernambuco. In a separate working copy, move any existing `pixc_pld_filtered.csv` outside the processed directory before running the extraction cell. Otherwise, the notebook reuses the checkpoint.
 
 ---
 
-# 10. Expected Outputs
+## 10. Expected Outputs
 
-After successfully executing the core development workflow, the repository will contain updated:
+The core development workflow writes outputs to these directories.
 
 ```text
 results/
+├── filter_outputs/
 ├── figures/
 └── tables/
 ```
 
-Notebook 09 additionally generates:
+Notebook 09 reads or creates the spatial checkpoint and writes the cycle-level WSE file.
 
 ```text
 data_processed/independent_test/processed/
@@ -328,7 +296,7 @@ data_processed/independent_test/processed/
 └── pixc_wse_cycle.csv
 ```
 
-and:
+It also writes figures and tables to the following directories.
 
 ```text
 results/independent_test/
@@ -338,15 +306,15 @@ results/independent_test/
 
 The independent-test figures include individual reservoir WSE time series and a multi-reservoir comparison panel.
 
-The independent-test tables include:
+The independent evaluation produces four types of tables.
 
-- reservoir characteristics and data availability;
-- temporal observation coverage for PIXC Filtered and LakeSP;
-- relative WSE performance where local reference data are available;
+- reservoir characteristics and data availability
+- temporal observation coverage for PIXC Filtered and LakeSP
+- relative WSE performance where local reference data are available
 - development-control accuracy outputs for Governo.
 
 
-Additionally, executed notebook copies from the automated development workflow are stored in:
+The automated workflow saves copies of the executed notebooks in this directory.
 
 ```text
 code/notebooks_executed/
@@ -354,108 +322,65 @@ code/notebooks_executed/
 
 ---
 
-# 11. Execution Summary
+## 11. Execution Summary
 
-```text
-Clone repository
-        │
-        ▼
-Install Pixi
-        │
-        ▼
-pixi install
-        │
-        ▼
-Download Zenodo archives
-        │
-        ▼
-Extract into repository root
-        │
-        ▼
-Open 00_Run_Pipeline.ipynb
-        │
-        ▼
-Run development workflow
-        │
-        ▼
-Open 09_Apply_RF_Filter_Independent_Test.ipynb
-        │
-        ▼
-Run independent evaluation
-        │
-        ▼
-Development and independent-test figures and tables reproduced
-```
+1. Clone the GitHub repository or extract the Zenodo software archive.
+2. Install Pixi and run `pixi install` in the directory containing `pixi.toml`.
+3. Extract both data archives into that directory.
+4. Run Notebook 00 for the core workflow or Notebooks 04–08 for the masked-data route.
+5. Run Notebook 09 separately using the instructions in Section 8.
+6. Check the output directories listed in Section 10.
 
 ---
 
-# 12. Troubleshooting
+## 12. Troubleshooting
 
-## Pixi not found
+### Pixi not found
 
-If the terminal reports:
-
-```text
-pixi: command not found
-```
-
-install Pixi following the official installation instructions.
+If the terminal reports `pixi: command not found`, check the installation in Section 4 and reopen the terminal.
 
 ---
 
-## Missing datasets
+### Missing datasets
 
-If notebooks cannot locate `data_processed/`, verify that:
+If notebooks cannot locate `data_processed/`, check the following items.
 
-- `processed_datasets.zip` was downloaded;
-- the archive was extracted directly into the repository root;
+- `processed_datasets.zip` was downloaded
+- the archive was extracted directly into the repository root
 - extraction did not create an unnecessary additional top-level directory.
 
-For Notebook 09, also verify that the following directory exists:
-
-```text
-data_processed/independent_test/
-```
-
-with the required `lakesp/`, `reference_wse/`, and processed input datasets restored from Zenodo.
+For Notebook 09, check that `data_processed/independent_test/` contains the three directories listed in Section 7.
 
 ---
 
-## SSH authentication
+### SSH authentication
 
-If cloning via SSH produces:
-
-```text
-Permission denied (publickey)
-```
-
-configure your SSH key in GitHub or clone using HTTPS.
+If Git reports `Permission denied (publickey)`, configure your SSH key in GitHub or clone using HTTPS.
 
 ---
 
-## Notebook 02
+### Notebook 02
 
-If Notebook 02 fails, verify:
-
-- the original SWOT NetCDF products were downloaded;
-- all NetCDF paths have been correctly configured.
+Check that the original SWOT NetCDF products are available and the configured paths point to them.
 
 ---
 
-## Notebook 09
+### Notebook 09
 
-If Notebook 09 fails, verify:
+If Notebook 09 fails, check the following items.
 
-- the independent-test processed datasets were restored from the Zenodo archive;
-- the PLD database is available under the expected GIS data location;
-- the LakeSP and local-reference files are available under `data_processed/independent_test/`;
-- if reproducing the PIXC spatial-selection step from source data, the original SWOT PIXC products have been downloaded separately and the corresponding input paths have been updated.
+- The independent-test processed datasets were restored from the Zenodo archive.
+- `results/tables/table_si_filters_dictionary_RF_FULL_PERMUTATION_accept30cm_bal_perm.csv` is present for the selected filter (see Notebook 07).
+- The Governo control audit is available under `results/filter_outputs/SWOT_verD_F12_G4_water_near_water_interfer_noise_25th/timeseries_audit/`.
+- If PLD validation fails, check `PLD_PATH` and the lake identifiers or use the archived checkpoint route in Section 8.
+- The LakeSP and local-reference files are available under `data_processed/independent_test/`.
+- If reproducing the PIXC spatial-selection step from source data, the original SWOT PIXC products have been downloaded separately and the corresponding input paths have been updated.
 
 Notebook 09 intentionally reuses the selected filter and thresholds from the development workflow. These parameters should not be recalibrated using the independent-test reservoirs.
 
 ---
 
-## Jupyter kernel
+### Jupyter kernel
 
 The workflow executes notebooks using the local `python3` Jupyter kernel.
 
@@ -463,7 +388,7 @@ Ensure that the Pixi-managed environment is active before executing the workflow
 
 ---
 
-## Repository paths
+### Repository paths
 
 The notebooks automatically detect the repository root by locating `pixi.toml`.
 
@@ -473,16 +398,10 @@ Paths to original external SWOT NetCDF archives may require local configuration 
 
 ---
 
-# 13. Reproducibility Statement
+## 13. Reproducibility Statement
 
-The complete workflow has been independently validated on:
+The authors tested the core development workflow from a clean repository clone on Windows 11, Ubuntu 22.04 LTS, and the HAWK High-Performance Computing (HPC) environment. They created the Pixi environment, restored the archived datasets, and regenerated the original development outputs.
 
-- Windows 11
-- Ubuntu 22.04 LTS
-- HAWK High-Performance Computing (HPC) environment
+Notebook 09 runs separately. Its processed inputs are included in the dataset archive. The additional sensitivity analyses and revised figure layouts are outside the scope of version 1.0.0.
 
-Starting from a clean repository clone, the Pixi-managed software environment was successfully created, archived datasets were restored from Zenodo, and the development workflow reproduced the reported figures, tables, and intermediate products without requiring machine-specific repository path modifications.
-
-The independent-evaluation datasets are distributed through updated versions of the same Zenodo records and preserve the directory structure required by Notebook 09. This allows the independent analysis to be reproduced within the same software environment and repository organization.
-
-This validation confirms that the workflow is portable across operating systems and reproducible using the archived datasets distributed with this repository.
+See the [README](README.md) for the article citation, licenses, and version information.
